@@ -1,0 +1,229 @@
+{
+  "weekId": "2026-11-29",
+  "title": "Russian missiles land in Poland as markets flip to Extreme Fear",
+  "published": "2026-11-29",
+  "timezone": "Europe/Prague",
+  "weekLabel": "29 Nov–5 Dec 2026",
+  "topMovers": [
+    {
+      "magnitude": "22 to 57",
+      "label": "Russian missiles fall in Poland",
+      "cause": "Russian missiles came down in Poland and a Russian drone crossed Polish airspace days later (Kyiv Independent, NV). NATO allies sent early warning aircraft and may add forces in Europe. Poland's World Monitor risk score jumped 35 points, the biggest move of any country. Polymarket odds of a NATO-Russia clash by Dec 31 rose from 11% to 14.5%.",
+      "tone": "down",
+      "domain": "war"
+    },
+    {
+      "magnitude": "-4.3%",
+      "label": "Stocks slide, CNN gauge hits Extreme Fear",
+      "cause": "The S&P 500 fell from 7,561.67 to 7,237.17 and the Nasdaq 4.2% to 24,090. The VIX rose from 19.3 to 26.6. CNN Fear and Greed fell from 39 to 17 (Extreme Fear) and World Monitor's composite from 59 to 46. Treasury yields fell: the 2-year dropped 25 bp to 4.63% and the 10-year 23 bp to 4.92% (Nov 20).",
+      "tone": "down",
+      "domain": "public_policy"
+    },
+    {
+      "magnitude": "-9.5%",
+      "label": "Oil drops to a three-month low despite Hormuz mines",
+      "cause": "Brent fell from $95.27 to $86.24 and WTI from $88.30 to $79.73 on signs that US-Iran diplomacy continues (Bloomberg). Iran claimed 3 tankers hit mines in the Strait of Hormuz (Times of India), and Hormuz traffic fell to 2.3 transits a day against a normal 87.1. Polymarket puts a US-Iran effective ceasefire by Nov 30 at 65%.",
+      "tone": "watch",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "-8.5%",
+      "label": "Copper routs, gold slides again",
+      "cause": "Copper fell from $6.01 to $5.50/lb and gold 6.5% to $3,624.80, the second straight weekly drop for both. Mining.com says the copper rout threatens Chile's budget. Indonesia is drafting a plan to send 70% of mining benefits to the state (SCMP, Mining.com).",
+      "tone": "down",
+      "domain": "natural_resources"
+    },
+    {
+      "magnitude": "75 to 88",
+      "label": "Yemen back to Critical as Saudi strikes widen",
+      "cause": "Saudi Arabia intercepted three Houthi missiles aimed at Riyadh (Reuters), and Houthi media said Saudi strikes left 25 dead or missing (Gulf News). Yemen is the only Critical country on World Monitor's index. Israel rose 20 points to 70 and Iran 10 to 80 after Iranian strikes on a Bahrain industrial site and US positions (The National, Daily Sabah).",
+      "tone": "down",
+      "domain": "war"
+    }
+  ],
+  "domains": {
+    "energy": {
+      "summary": "Source: World Monitor crawlable-live-pulse-2026-11-24.json (capturedAt 2026-11-24, quotes as of 05:26 Prague time), compared with the 2026-11-16 pulse. It is the newest pulse World Monitor has published, so the data is five days old and misses Nov 24 to 29. Oil fell hard while gas rose. Brent dropped 9.5% to $86.24 and WTI 9.7% to $79.73 as traders bet on US-Iran diplomacy, even as Iran claimed three tankers hit mines in Hormuz. US natural gas rose 12.1% to $3.54. EU storage drew to 69.2%. US crude stocks built for a second week.",
+      "cascadingImpacts": [
+        "Oil near a three-month low + Croatia cutting fuel prices for a third week (Xinhua) → pump relief in importers → Germany still plans a three-month gasoline price cap from next year (pending cabinet vote)",
+        "Iranian strikes on Bahrain + Qatar's LNG expansion pushed to 2027 + EU storage at 69.2% → gas tightens while oil eases → Europe pays more for winter heat even as fuel gets cheaper"
+      ],
+      "bullets": [
+        "Brent $86.24 (-9.5% WoW), WTI $79.73 (-9.7%). US natural gas $3.54 (+12.1%).",
+        "EIA via World Monitor, week to Nov 13: US crude 417.8 Mb (+3.4 Mb); SPR 276.4 Mb (-3.2 Mb); refinery runs 16.9 mb/d; US gas storage 3,882 Bcf (+20).",
+        "EU gas storage 69.2% on Nov 21, down from 70.8% on Nov 13.",
+        "Japan and South Korea face a petrol rationing threat as the Iran war disrupts oil routes (Herald.Wales). Militants closed a Libyan oil pipeline (MEED).",
+        "Bangladesh received its eighth uranium shipment for the Rooppur nuclear plant; Namibia's uranium exports are feeding nuclear plans; Iran and Azerbaijan are finalizing an oil and gas deal (Mehr)."
+      ]
+    },
+    "ai": {
+      "summary": "The Nvidia scandal moved to enforcement. The Trump administration blacklisted Megaspeed, the Singapore cloud firm at the center of the affair (NYT, CBC), and Singapore opened its own probe (Reuters). Singapore's PM said the country is no backdoor for US chips (FT). Jensen Huang's return revived the AI trade in Asia, with Taiwan's Nvidia suppliers near their daily price limits (CNBC, Bloomberg), but US tech fell with the market.",
+      "cascadingImpacts": [
+        "US blacklisting of Megaspeed + Singapore's probe + US Treasury pressing Singapore and Malaysia on Iran sanctions (Reuters) → Southeast Asian hubs tighten chip and cloud compliance → slower, costlier compute routing for Chinese buyers",
+        "AI data centers disrupting UN climate talks (The Verge) + Indiana moratorium odds at 19.5% → more political limits on power-hungry builds → compute shifts to places that court it, like South Africa's new data center push"
+      ],
+      "bullets": [
+        "Nasdaq 24,090 (-4.2% WoW), S&P 500 7,237.17 (-4.3%). Bitcoin $60,451 (-6.7%), Ethereum $1,702 (-6.3%).",
+        "Polymarket: Google has the best AI model at end-December 83.5% (from 76.5%); Nvidia largest company by market cap on Dec 31 15.4%; AI bubble bursts in 2026 11.3%; Indiana data center moratorium by end-2027 19.5%.",
+        "US prosecutors say an OpenAI engineer held dozens of meeting recordings (FT).",
+        "Australia will treat AI as a key foreign policy issue (SCMP); Barbados set a February deadline for a CARICOM AI framework; the UAE will train one million AI coders in the Dominican Republic (The National).",
+        "Cyber: Austria said a ministry website was hacked and staff data accessed (g1)."
+      ]
+    },
+    "war": {
+      "summary": "The Ukraine war reached NATO soil. Russian missiles fell in Poland and a drone followed, sending Poland's score from 22 to 57. Ukraine hit Russian ships far from the front: a warship at a base in Libya and a cargo ship in the Gulf of Finland. In the Gulf, Iran struck Bahrain and claimed tanker mine hits in Hormuz while talks with Washington continue. Saudi Arabia and the Houthis traded fire, and Yemen rose to 88, the only Critical score.",
+      "cascadingImpacts": [
+        "Russian missiles in Poland + Ukrainian drone strikes on Russian ships in the Baltic and Libya → the war spreads across NATO borders and sea lanes → higher odds of a NATO-Russia clash (14.5%) and more pressure on Baltic shipping",
+        "Iranian strikes on Bahrain + tanker mine claims in Hormuz + Trump suggesting strikes resume in 2027 if talks fail (Rigzone) → Gulf risk stays high even as oil falls → markets are pricing diplomacy that can still collapse"
+      ],
+      "bullets": [
+        "Risk scores (v14): Yemen 88 (Critical); Iran 80, Syria 80, Ukraine 75, Israel 70, Mexico 70, Pakistan 70, Iraq 69, Russia 68, Lebanon 67 (High). Poland 57 and China 55 (Elevated). Taiwan rose 10 to 33.",
+        "Zelensky called for four-way peace talks with Russia, Europe and the US (France 24); Russia-Ukraine ceasefire by Dec 31 is priced at 10.5%. Bulgaria welcomed India's Ukraine ceasefire proposal.",
+        "Polymarket: Israel-Iran ceasefire holds through Dec 31 75.5%; US-Iran effective ceasefire by Nov 30 65%; US ends Iran blockade by Dec 31 15.2% (from 18.7%); Iran full airspace closure 14.5% (from 21%).",
+        "Israeli forces pushed into southern Syria (Al Jazeera). Israeli strikes killed at least four in Gaza including a UNRWA worker (Ahram), and the UN says the Gaza war undid 77 years of development.",
+        "The ICJ found Myanmar guilty of genocide against the Rohingya; the UK sanctioned five Myanmar generals. Drone strikes hit homes and a UN building in Khartoum (France 24).",
+        "UCDP data now covers October: 18 countries above 25 battle deaths, led by Ukraine (6,194), Yemen (1,563), Sudan (692), Nigeria (659), Pakistan (517) and Ethiopia (503). November ACLED counts so far: Ukraine war 2,619 deaths, Red Sea region 1,490, Sudan 514."
+      ]
+    },
+    "food": {
+      "summary": "Drought and war drove the food signals, with no global grain shock in the data. Lesotho declared a national food insecurity disaster. Drought is pushing up food prices in Mauritius and hit Tonga and Papua New Guinea. Reports from Sudan call its famine a product of war. Afghan inflation reached 7.8% as food prices rose (WFP via Amu TV).",
+      "cascadingImpacts": [
+        "Oil down 9.5% + Croatia and others cutting fuel prices → cheaper diesel for farming and transport → some relief for food importers over the next quarter",
+        "Bird flu on a Polish turkey farm (Reuters) + FMD outbreaks prompting live animal shipments to Mauritius → more animal disease controls → tighter poultry and meat trade in affected regions"
+      ],
+      "bullets": [
+        "Lesotho: national food insecurity disaster declared (APO).",
+        "Mauritius: drought is straining farms and raising food prices (Africanews).",
+        "Greece plans a new route for Ukrainian grain exports (NV).",
+        "Mubadala Capital is in talks to buy into Brazilian fertilizer port operator Rocha (EnterpriseAM).",
+        "Namibia targets 80% food self-sufficiency by 2030; Brunei's sultan called for regional food and energy security cooperation."
+      ]
+    },
+    "transport": {
+      "summary": "Hormuz traffic fell further and European straits slowed. World Monitor shows Hormuz at 2.3 transits a day (from 3.9) against an 87.1 baseline, and a ship burned near Khasab on Nov 23. Bab el-Mandeb held at 25.6 against 33.4. Dover fell 10% to 159 and Gibraltar 9% to 123.7. Belgium's national strike shut airports and public transport.",
+      "cascadingImpacts": [
+        "Hormuz near zero + Bab el-Mandeb at three quarters of normal + Cape at 75 of 88.8 → Gulf and Red Sea cargo stays rerouted → longer voyages keep tanker and container capacity tight",
+        "Ukrainian drone hits on Russian ships + Estonia saying it must get used to drone attacks in the Baltic → higher war-risk cover for Baltic and Black Sea traffic → sailors call the Black Sea a 'ship graveyard' (OC Media)"
+      ],
+      "bullets": [
+        "Chokepoints, 7-day average transits vs baseline: Hormuz 2.3 vs 87.1 (Red); Kerch 0.4 vs 14.1 (Red); Bab el-Mandeb 25.6 vs 33.4; Suez 46.1 vs 38; Bosphorus 48.6 vs 92.6; Cape of Good Hope 75 vs 88.8.",
+        "Dover 159 (from 177.3), Gibraltar 123.7 (from 136), Taiwan Strait 220.9 (from 229.9), Malacca 229.9 (normal).",
+        "Belgium: a cost-of-living strike shut airports and public transport and cancelled flights (France 24, MyJoyOnline).",
+        "Spanish airline Plus Ultra suspended all operations, hitting routes to Argentina, Venezuela, Colombia and Peru (La Prensa).",
+        "Russia retrieved a burning cargo ship from the Gulf of Finland after a drone strike (Yle, gCaptain)."
+      ]
+    },
+    "logistics": {
+      "summary": "Supply chains absorbed rerouting and a subsea cable fault. A fault on the SEA-ME-WE 5 cable off Pakistan caused a nationwide internet drop on Nov 18, and a grid failure cut power and internet across Côte d'Ivoire on Nov 23. Shipbuilding kept getting orders: Hanwha Ocean won two VLCC orders. Mining logistics investments moved in Africa.",
+      "cascadingImpacts": [
+        "SEA-ME-WE 5 fault off Pakistan + Red Sea conflict near other cable routes → less redundancy on Europe-Asia data links → longer repair times in contested waters",
+        "Simandou iron ore exports beating targets (CNBC Africa) + Brazilian iron ore stocks rising at Chinese ports → more seaborne ore supply → pressure on iron ore prices"
+      ],
+      "bullets": [
+        "World Monitor internet outages: 7 tracked, 1 ongoing (Côte d'Ivoire, nationwide, power). Pakistan nationwide on Nov 18 from the SEA-ME-WE 5 fault.",
+        "Cameroon allocated CFA1.8bn to study a rail link from Kribi port to the Dja mining region; Algeria advanced its Annaba port mining railway.",
+        "Mali mobilized 1,277 tankers to haul about 58 million litres of fuel (La Nouvelle Tribune).",
+        "The UK removed an LNG carrier from its Russia sanctions list (Baird Maritime).",
+        "Bolivia raised its emergency fuel import ceiling to $1.3bn as state firm YPFB struggles (Latin Times)."
+      ]
+    },
+    "demographics": {
+      "summary": "Conflict and disease shaped population pressure. WHO says heavy fighting in Ituri traps Ebola responders in DR Congo. Zambia recorded 60 new cholera cases and two deaths. A Honduran migrant caravan left Chiapas for Mexico City, the US deported 25 third-country migrants to Liberia, and Malaysia will keep working with Myanmar on Rohingya repatriation after the genocide ruling.",
+      "cascadingImpacts": [
+        "Fighting in Ituri + Ebola responders cut off → slower case tracing → higher risk of spread along eastern DRC trade routes",
+        "Cost-of-living strike in Belgium + wage protests in Venezuela → household strain shows up as labour unrest → more pressure on governments to cap prices"
+      ],
+      "bullets": [
+        "DR Congo: fighting in Ituri traps Ebola responders (UN News, WHO).",
+        "Zambia: 60 new cholera cases, 2 deaths (ZNBC).",
+        "UNHCR issued new Italy sea arrival and Romania Ukrainian refugee updates; Malta's audit office could not say how many migrants live there.",
+        "Bhutan is working to keep older citizens economically active as its population ages.",
+        "Afghan women forced back from Iran struggle to rebuild (UN News)."
+      ]
+    },
+    "public_policy": {
+      "summary": "Markets moved from rate fear to growth fear. Treasury yields fell 16 to 25 bp from 1 year out, the 30-year eased to 5.31%, and the 10s2s spread widened to +29 bp. Brazil cut its 2027 growth forecast to 1.8% and raised its inflation forecast. Japan's yen firmed on intervention fears. France will build strategic stocks of rare earths and priority metals.",
+      "cascadingImpacts": [
+        "Stocks down 4.3% + VIX at 26.6 + yields falling 25 bp at 2 years → markets price slower growth over higher rates → the December Fed decision gets harder to call",
+        "US sanctions on Iran shadow banking + Megaspeed blacklisting + pressure on Singapore and Malaysia → sanctions policy now targets Asian financial and tech hubs → higher compliance costs for regional banks and cloud firms"
+      ],
+      "bullets": [
+        "US Treasury yields (Nov 20): 3-month 4.32%, 2-year 4.63%, 10-year 4.92%, 30-year 5.31%; 10s2s +29 bp.",
+        "EUR/USD 1.0912 (-1.0%), USD/JPY 158.98 (-0.4%).",
+        "Brazil: 2027 growth forecast cut to 1.8% (MercoPress). Antigua and Barbuda inflation 8.6% in October. S&P upgraded Uzbekistan.",
+        "Türkiye's central bank may tap gold reserves to strengthen its FX position. Germany plans a three-month gasoline price cap.",
+        "World Monitor debt clock: world public debt $119.3T, US $40.69T (126.8% of GDP), Japan 199.4% of GDP."
+      ]
+    },
+    "natural_resources": {
+      "summary": "Metals sold off for a second week. Copper fell 8.5% to $5.50/lb and gold 6.5% to $3,624.80. Producers kept planning long-term supply anyway: BHP will invest up to $17.4bn to double South Australia's copper output to 650,000 tonnes a year by 2040. Panama says First Quantum accepted conditions for talks on reopening Cobre Panama. Resource nationalism kept spreading.",
+      "cascadingImpacts": [
+        "Copper at $5.50/lb + Chile's budget at risk + BHP's $17.4bn plan → short-term price pain while majors lock in 2040 supply → mid-size producers may delay projects",
+        "Indonesia's 70% state share plan + France's new strategic metal stocks + Western interest in tungsten to break China's grip → governments treat minerals as strategic assets → more state control on both producer and consumer sides"
+      ],
+      "bullets": [
+        "Gold $3,624.80/oz (-6.5% WoW); copper $5.50/lb (-8.5%).",
+        "Indonesia: plan for 70% of mining shares or revenue to go to the state (SCMP, Tempo).",
+        "Panama: First Quantum accepts conditions for talks to reopen Cobre Panama (Reuters).",
+        "Angola opened a $20m gold refinery; Ghana is Africa's top gold producer; Malawi earned $53.5m from gold exports in August.",
+        "Thailand, which supplies up to 80% of Myanmar's mining chemicals, moved to curb exports after a toxic river crisis (Nation Thailand)."
+      ]
+    }
+  },
+  "cascadingImpacts": [
+    "Russian missiles in Poland + Ukrainian strikes on Russian ships in the Baltic and Libya → the war spreads across NATO borders and sea lanes → defense spending and Baltic shipping risk rise together",
+    "Stocks down 4.3% + CNN Fear and Greed at 17 + 2-year yield down 25 bp → investors swap rate fear for growth fear → metals and crypto keep falling (copper -8.5%, gold -6.5%, bitcoin -6.7%)",
+    "Oil down 9.5% on US-Iran diplomacy + Hormuz at 2.3 transits a day + Iranian strikes on Bahrain → prices assume a deal that has not happened → a sharp oil rebound if talks fail"
+  ],
+  "outlooks": {
+    "1m": {
+      "base": [
+        "NATO reinforces Poland and the Baltics; no direct NATO-Russia clash (14.5% by Dec 31).",
+        "US-Iran talks continue and Brent trades $78 to $92, while Hormuz stays mostly shut.",
+        "Markets stay volatile into the Dec 9 Fed meeting, with the VIX in the mid-20s.",
+        "No Russia-Ukraine ceasefire by year-end (10.5%)."
+      ],
+      "risks": [
+        "Another Russian strike on NATO territory triggers Article 4 talks or a direct response.",
+        "US-Iran talks fail and oil jumps back above $95.",
+        "A deeper sell-off pulls bitcoin under $55,000 (24.1% in November) and hits credit."
+      ]
+    },
+    "6m": {
+      "base": [
+        "Europe ends winter with storage well under 50% and high gas prices; oil stays below last month's levels if Iran talks hold.",
+        "Asian chip and cloud hubs tighten compliance after Megaspeed.",
+        "Metals stay weak while growth fears last; producer states keep raising their share of mining income."
+      ],
+      "risks": [
+        "The war widens to the Baltic Sea with regular strikes on shipping.",
+        "Saudi-Houthi fighting escalates into a full campaign.",
+        "A US recession scare pushes the Fed into cuts and the dollar lower."
+      ]
+    },
+    "2y": {
+      "base": [
+        "NATO's eastern flank becomes a permanent forward-defense zone with higher spending.",
+        "Gulf and Red Sea routes stay partly closed; Cape and Malacca carry more Asia-Europe trade.",
+        "New copper supply from BHP and a possible Cobre Panama restart eases the later-decade gap."
+      ],
+      "risks": [
+        "A Ukraine settlement splits Europe and the US.",
+        "Ebola becomes endemic in eastern DRC.",
+        "Repeated cable faults in contested waters cut Europe-Asia data capacity."
+      ]
+    },
+    "5y": {
+      "base": [
+        "Energy security rests on diverse LNG, nuclear (Asia, Bangladesh, Namibian uranium) and storage.",
+        "AI compute splits into allied and Chinese blocs, with Southeast Asia enforcing the line.",
+        "States own a larger share of mines and hold strategic metal stocks, as France and Indonesia plan."
+      ],
+      "risks": [
+        "Debt stress in Japan (199% of GDP) and the US (127%) if long yields return above 5.5%.",
+        "Permanent loss of free passage at Hormuz and Bab el-Mandeb.",
+        "Copper shortages slow grid and EV buildouts if low prices delay projects now."
+      ]
+    }
+  }
+}
