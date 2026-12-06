@@ -1,0 +1,230 @@
+{
+  "weekId": "2026-12-06",
+  "title": "Ukraine hits Critical as Iran mines Hormuz and Gulf strikes reach Kuwait",
+  "published": "2026-12-06",
+  "timezone": "Europe/Prague",
+  "weekLabel": "6–12 Dec 2026",
+  "topMovers": [
+    {
+      "magnitude": "75 to 88",
+      "label": "Ukraine becomes the only Critical country",
+      "cause": "Russia fired more than 3,500 drones, bombs and missiles at Ukraine in a week, and a drone strike injured a child in Lviv Oblast (Kyiv Independent). Kyiv hit Putin's elite drone unit, and Zelensky said he could accept a ceasefire (The Independent). ACLED counts 3,746 deaths in the Ukraine war so far in November, up from 2,619 a week earlier.",
+      "tone": "down",
+      "domain": "war"
+    },
+    {
+      "magnitude": "+6.4%",
+      "label": "Iran mines Hormuz and oil bounces",
+      "cause": "US forces struck an Iranian drone trying to drop sea mines in the Strait of Hormuz (Times of Israel), and the IRGC said a tanker hit a mine off Oman (Trend). Hormuz still runs 2.7 transits a day against a normal 86.9. Brent rebounded from $86.24 to $91.80 and WTI from $79.73 to $84.06 during Nov 24. Araghchi said US talks made no progress, with Iran's two-day proposal to reopen Hormuz still on the table (Al Jazeera, Mehr).",
+      "tone": "down",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "2,553 deaths",
+      "label": "Gulf war reaches Kuwait; Pakistan sends troops to Saudi",
+      "cause": "Two Italians died in an alleged Iranian drone attack on Kuwait, which Tehran denies (Egypt Independent). Pakistan will send troops to Saudi Arabia after Houthi attacks (NPR), and Saudi Arabia intercepted three Houthi cruise missiles (Saudi Gazette). ACLED's Red Sea count reached 2,553 November deaths, 2,548 in Yemen. Qatar reportedly pushed its LNG expansion to 2027 after an Iranian drone attack.",
+      "tone": "down",
+      "domain": "war"
+    },
+    {
+      "magnitude": "6,000+ deaths",
+      "label": "Ebola in DR Congo becomes the worst outbreak on record",
+      "cause": "Government data show more than 6,000 Ebola deaths in DR Congo (France 24, RTÉ, Arab News). Last week WHO said fighting in Ituri had trapped responders. Greece called its migrant influx the most difficult yet, with about 2,000 arrivals on Crete since Nov 27 (Reuters, MyJoyOnline).",
+      "tone": "down",
+      "domain": "demographics"
+    },
+    {
+      "magnitude": "Right wins Spain",
+      "label": "Spain swings right as the BOJ signals a December hike",
+      "cause": "Conservative and far-right parties defeated Pedro Sánchez in Spain's election; the FT says it sets the tone for Europe's election supercycle. The Bank of Japan's chief signaled a strong chance of a December rate hike and Japan's 10-year yield jumped (Nikkei Asia, Economic Times). The US warned South Korea that chip tariffs could rise from 15% to 25% (Korea Times).",
+      "tone": "watch",
+      "domain": "public_policy"
+    }
+  ],
+  "domains": {
+    "energy": {
+      "summary": "Source: World Monitor crawlable-live-pulse-2026-11-30.json (captured Nov 30, 05:46 Prague time), compared with the Nov 24 pulse. It is the newest pulse World Monitor has published, so it misses Nov 30 to Dec 6. Its market quotes stop at Nov 24, 19:32 Prague time, so price moves below cover only the Nov 24 session, not a full week. Oil rebounded on Hormuz mine risk while gas tightened in Europe. Brent rose 6.4% to $91.80 and WTI 5.4% to $84.06 in the Nov 24 session. US natural gas eased 2.4% to $3.45. EU storage drew to 66% on Nov 27 from 69.2% a week earlier. OPEC+ held output steady, though an Iraq dispute clouds its 2027 plans (FXEmpire).",
+      "cascadingImpacts": [
+        "Iranian sea-mine attempts in Hormuz + a tanker mine hit off Oman + Kuwait's oil minister warning of supply disruptions → war-risk premiums return → Asian refiners cut Gulf exposure, as Petronas did by taking Hormuz-linked crude down to 11%",
+        "EU storage at 66% + Qatar's LNG expansion delayed to 2027 + Qatar's recovery falling short as winter demand rises (OilPrice) → a tighter winter gas balance → governments reach for price controls, like the UK's reported push for fixed energy prices and the Czech windfall tax on refineries"
+      ],
+      "bullets": [
+        "Brent $91.80 (+6.4% vs the Nov 24 morning quote), WTI $84.06 (+5.4%), US natural gas $3.45 (-2.4%).",
+        "EIA via World Monitor, week to Nov 20: US crude 418.9 Mb (+1.1 Mb, third weekly build); SPR 273.5 Mb (-2.9 Mb); refinery runs 17.3 mb/d; US gas storage 3,858 Bcf (-24).",
+        "EU gas storage 66% on Nov 27.",
+        "Czech lower house endorsed a windfall tax on refineries (S&P Global). South Korea's first oil price cap compensation settled near 1 trillion won against industry claims of 3 trillion.",
+        "New supply: Petronas and Staatsolie took FID on Suriname's first offshore gas project; FID taken for a Timor-Leste offshore oil project; Oman LNG targets 13 mtpa by 2030; a tribunal rejected Argentina's bid to halt Falklands drilling (UN News).",
+        "Polymarket: IEA asks Germany to release oil stocks by Dec 31 at 12%."
+      ]
+    },
+    "ai": {
+      "summary": "AI hit permit and trade walls. Google halted construction of a Belgian AI data centre after a permit dispute (BBC, The Hill). The US cited chip oversupply risk and warned South Korea that chip tariffs could rise to 25%; Korea is enlarging its stock stabilisation fund with a $15bn backstop. Regulators widened their view: the UK FCA warned AI agents could face financial regulation as Meta Muse launched in the UK, and Australia's central bank flagged rising AI risks to the financial system (Reuters).",
+      "cascadingImpacts": [
+        "US chip tariff threats to Korea + China reserving 'necessary measures' against new Trump tariffs + US policy threats to India's chip push (Digitimes) → chip supply chains face tariff risk from both sides → higher costs and slower fab and packaging decisions in Asia",
+        "Google's Belgian permit halt + Indiana moratorium odds up to 23% → local permits become the binding limit on AI buildouts → compute goes where power and permits come easier"
+      ],
+      "bullets": [
+        "Nasdaq 24,129.5 (+0.2% in the Nov 24 session), S&P 500 7,297.49 (+0.8%).",
+        "Polymarket: AI bubble bursts in 2026 15.9% (from 11.3%); Google has the best AI model at end-December 79.5% (from 83.5%); Indiana data center moratorium by end-2027 23% (from 19.5%).",
+        "Taiwan's TAIEX surged past 40,000 on the first trading day after Taiwan's election, with TSMC up NT$50 (BigGo Finance).",
+        "Defense AI: Sakana AI set up a defense and intelligence subsidiary; Harmattan AI's CEO said Morocco and India could overtake France in defense tech.",
+        "Anthropic, ALX and Rwanda reported first-year results of their AI education partnership. SpaceX denied a report that Iran used Starlink in attacks on US forces (CBS)."
+      ]
+    },
+    "war": {
+      "summary": "Ukraine rose to 88, now the only Critical score on World Monitor's index, as Russia kept up mass strikes and Kyiv struck back at drone units and ships. The Gulf war spread: Iran tried to mine Hormuz, a drone attack killed two Italians in Kuwait, and Pakistan is sending troops to Saudi Arabia. Yemen, Iran, Syria and Iraq each fell 8 to 10 points despite this, and Poland fell back from 57 to 32. Myanmar's junta killed more than 70 people in airstrikes a week after the genocide ruling (AP).",
+      "cascadingImpacts": [
+        "Iranian sea-mine attempts + the Kuwait drone attack + Pakistani troops for Saudi Arabia → the Gulf conflict draws in more states → the talks that oil prices assume get harder to close",
+        "Russian mass strikes + Poland's security chief calling to lift limits on shooting down Russian missiles + Turkey taking NATO's air mission in Romania → NATO's eastern flank shifts toward active air defense → higher odds of direct NATO-Russia contact, though markets cut a clash by Dec 31 to 12.5%"
+      ],
+      "bullets": [
+        "Risk scores (v14): Ukraine 88 (Critical); Yemen 80, Russia 71, Israel 70, Iran 70, Mexico 70, Pakistan 70, Syria 70, Lebanon 69 (High). Türkiye rose 12 to 51 after a Ukrainian kamikaze drone crashed there.",
+        "Germany (16 to 33), the UK (19 to 33) and France (17 to 31) rose, while China (55 to 41), Taiwan (33 to 20), South Korea (27 to 14) and Japan (24 to 7) fell. World Monitor gives no single cause for these swings.",
+        "Polymarket: Israel-Iran ceasefire holds through Dec 31 77.5%; US ends Iran blockade by Dec 31 12.8%; Netanyahu out by end-2026 78.5%; Israel-Hamas ceasefire Phase II by Dec 31 11.8%.",
+        "Israel approved a limited International Stabilization Force mission into Gaza (Reuters). Israeli strikes hit south Lebanon ahead of talks (Arab News).",
+        "Ukrainian intelligence says North Korea stopped sending troops and missiles to Russia (Meduza); Kim Jong Un will visit China at Xi's invitation (Xinhua, Reuters).",
+        "ACLED November counts so far: Ukraine war 3,746 deaths, Red Sea region 2,553, Sudan 934. World Monitor tracks 53 military aircraft, 10 in the Iran theater and 4 each over the Baltic and Korea."
+      ]
+    },
+    "food": {
+      "summary": "Food stress showed up in local prices and drought, not global grain. Sri Lanka's wheat flour sales fell after a price hike, rising food prices are squeezing households in Tanzania, and food pushed Brunei's October CPI up 0.3%. Tonga restricted gatherings and car washing as El Niño drought worsened (RNZ), and Namibia faces severe water shortages.",
+      "cascadingImpacts": [
+        "Oil rebounding to $91.80 + Hormuz mine risk → diesel and fertilizer costs climb again → last week's relief for food importers fades",
+        "El Niño drought in Tonga and the Pacific + Namibian water shortages + Lesotho's food disaster last week → more southern hemisphere crop and water stress into the 2027 season → higher import needs and aid calls"
+      ],
+      "bullets": [
+        "Sri Lanka: wheat flour sales down after a price hike (Hiru News).",
+        "Tanzania: rising food prices squeeze household budgets (The Citizen).",
+        "Indonesia's exports to Cambodia passed $1bn as it uses food diplomacy (Phnom Penh Post).",
+        "US pork exports to the Dominican Republic stay above record pace; Algeria authorized imports of 55 more types of used farm equipment.",
+        "Seychelles is advancing plans to strengthen food security; Laos wants to grow its coffee sector."
+      ]
+    },
+    "transport": {
+      "summary": "Traffic slowed on Europe-Asia and Northeast Asian routes. Cape of Good Hope transits fell to 68.6 a day from 75 against a normal 89.1, Dover fell to 147.1 from 159, and the Korea Strait to 187.6 from 202.1. Hormuz (2.7 vs 86.9) and Kerch (0.1 vs 14.1) stay Red. A Russian shadow-fleet tanker, the Kairos, ran aground off Bulgaria (NV), and snow closed Sofia airport to landings overnight.",
+      "cascadingImpacts": [
+        "Hormuz near zero + Bab el-Mandeb at 27 of 33.4 + fewer Cape transits → Gulf and Red Sea cargo stays bottlenecked → tanker and container capacity stays tight into winter",
+        "Shadow-fleet tanker grounding off Bulgaria + Baltic drone warnings from Latvia and Estonia → Black Sea and Baltic routes carry more accident and war risk → higher insurance costs and coastal-state inspections"
+      ],
+      "bullets": [
+        "Chokepoints, 7-day average transits vs baseline: Hormuz 2.7 vs 86.9 (Red); Kerch 0.1 vs 14.1 (Red); Bab el-Mandeb 27 vs 33.4; Suez 45.6 vs 38.2; Bosphorus 49 vs 92.6; Cape of Good Hope 68.6 vs 89.1.",
+        "Malacca 219 (from 229.9), Taiwan Strait 223.4, Gibraltar 125.7, Panama 27.7 vs 31.1, Lombok 39.7 vs 36.",
+        "Egypt: public anger persists after a tanker explosion killed 32 (The National).",
+        "Bolivia: thousands marched as a national strike loomed for Nov 30 (Latin Times).",
+        "Dominica is reviewing tourism transport policy ahead of airport and cruise terminal growth."
+      ]
+    },
+    "logistics": {
+      "summary": "Networks steadied as Gulf cargo stayed constrained. World Monitor now lists 4 internet outages and none ongoing, after Côte d'Ivoire's grid-driven outage ended. Supply deals routed around the Gulf: Dangote's refinery signed an oil supply deal with DR Congo, and Petronas delivered the first bio-LNG cargo from Malaysia to Japan. Niger sanctioned three Chinese oil companies (Jeune Afrique).",
+      "cascadingImpacts": [
+        "Petronas cutting Hormuz-linked crude to 11% + Dangote supplying DR Congo + new LNG offtake in Vietnam (KN Energies) → buyers rebuild supply chains around non-Gulf sources → Atlantic Basin and Southeast Asian suppliers gain long-term contracts",
+        "Niger sanctions on Chinese oil firms + Guinea-Bissau's junta delaying elections to 2028 → more political risk in West African resource logistics → higher cost of capital for pipelines, ports and rail"
+      ],
+      "bullets": [
+        "Internet outages: 4 tracked, 0 ongoing (Côte d'Ivoire power, Pakistan SEA-ME-WE 5 cable fault, Ukraine regional from Russian strikes on power, Dominican Republic Claro network fault).",
+        "Egyptian trucking platform Trella raised $22m and reports profitability.",
+        "Jamaica's opposition asked what became of 15 Hurricane Melissa aid containers.",
+        "Guyana warned of blackouts during generator maintenance.",
+        "Kuwait approved a GCC security pact on information sharing."
+      ]
+    },
+    "demographics": {
+      "summary": "Disease and migration drove the week. DR Congo's Ebola outbreak passed 6,000 deaths, the worst on record. Greece faced about 2,000 boat arrivals on Crete in two days, and Mauritania rescued 3,187 migrants off its coast in ten days. UNHCR's weekly update tracks continuing Afghan returns, and South Sudan began registering voters for its first-ever election.",
+      "cascadingImpacts": [
+        "Ebola past 6,000 deaths + fighting in Ituri → health systems in eastern DRC stay overwhelmed → spread risk to neighbors along trade and displacement routes",
+        "Libya-to-Crete crossings + Mauritania's Atlantic route → migration pressure on southern Europe grows as Spain swings right → tighter EU asylum politics in 2027"
+      ],
+      "bullets": [
+        "DR Congo: Ebola deaths above 6,000 (France 24, Malay Mail).",
+        "Greece: about 1,700 rescued or arrived near Crete per gCaptain, about 2,000 since Nov 27 per MyJoyOnline.",
+        "Mauritania: 3,187 migrants rescued in ten days (SANA).",
+        "A Burundi activist warned young people will pay for HIV funding cuts (RFI); Ireland had among Europe's highest reported HIV rates last year.",
+        "Namibia: aging infrastructure and power outages strain water supply."
+      ]
+    },
+    "public_policy": {
+      "summary": "Policy shifted toward tighter money and a more right-leaning Europe. Spain's conservatives and far right beat Sánchez. The BOJ signaled a December hike and the yen sat at 159.48 per dollar. US Treasury yields edged up through Nov 27: the 2-year rose 6 bp to 4.69% and the 10-year 2 bp to 4.94%. Trade policy hardened: China reserved the right to respond to new Trump tariff proposals (Guardian), and Korea defended chip subsidies after US tariff warnings.",
+      "cascadingImpacts": [
+        "A BOJ hike signal + JGB yields jumping + US 30-year at 5.33% → global long rates stay high → refinancing pressure on Japan (199% debt to GDP) and the US (127%)",
+        "Spain's rightward shift + Le Pen hailing a 'patriotic wave' + Switzerland voting to ease arms exports → European politics tilts to security and border control → more defense spending and harder asylum rules"
+      ],
+      "bullets": [
+        "US Treasury yields (Nov 27): 3-month 4.35%, 2-year 4.69%, 10-year 4.94%, 30-year 5.33%; 10s2s +25 bp.",
+        "EUR/USD 1.0927, USD/JPY 159.48. VIX 23.81 (from 26.62). World Monitor fear and greed 50.8 Neutral (from 46); CNN 25 Fear (from 17).",
+        "Zambia held its key rate; India's RBI rate call is pending; Germany house prices fell 1.9% with mortgage rates at 4.09%.",
+        "Guinea-Bissau's junta pushed elections to 2028; Algeria's FLN led local elections; Kazakhstan's local election turnout was 58.55%.",
+        "World Monitor debt clock: world public debt $119.43T, US $40.74T (126.8% of GDP). Polymarket: Merz out as chancellor before June 30, 2027 at 20%."
+      ]
+    },
+    "natural_resources": {
+      "summary": "Metals steadied after two weeks of losses. Gold rose 2.1% to $3,700.20 and copper 2.4% to $5.63/lb in the Nov 24 session. Supply moves continued: Mali approved Roscan Gold's $219m project, Burkina Faso's Perkouan mine restarted after four years, and Australian Mining detailed BHP's $27bn plan for South Australian copper. Indonesia's 'nickel king' was implicated in a money laundering and treason probe (Lianhe Zaobao).",
+      "cascadingImpacts": [
+        "Indonesia's nickel probe + last week's plan for a 70% state share in mining → higher policy risk in the top nickel supplier → stainless makers pass on costs, as Taiwan's Yusco did with a fifth straight monthly 304 price hike",
+        "Gold at $3,700 + a 12.6-tonne gap in Guyana-UAE gold trade data + new West African mines → more gold flows through weakly policed channels → more scrutiny of Gulf refining hubs"
+      ],
+      "bullets": [
+        "Gold $3,700.20/oz (+2.1% vs the Nov 24 morning quote); copper $5.63/lb (+2.4%).",
+        "BHP: $27bn plan to transform South Australian copper (Australian Mining).",
+        "Mali approved Roscan Gold's $219m gold project; Burkina Faso's Perkouan mine resumed after four years.",
+        "Mundoro seeks partners for eight Serbian exploration licenses; Zambia copper exploration anchors RDN's growth plan.",
+        "Zimbabwe needs $52.7m to finish landmine clearance by 2030."
+      ]
+    }
+  },
+  "cascadingImpacts": [
+    "Iran's sea-mine attempts in Hormuz + the drone attack on Kuwait + Pakistani troops in Saudi Arabia → the Gulf war widens while talks stall → oil rebounds and European gas tightens into winter",
+    "Ukraine at Critical + Polish calls to shoot down Russian missiles + Spain's rightward election → Europe prioritizes defense and borders → fiscal pressure rises as long-term yields stay high",
+    "US chip tariff threats + China's warning of countermeasures + the BOJ hike signal → trade and rate risk land on Asian tech at once → volatility in Korean, Taiwanese and Japanese markets"
+  ],
+  "outlooks": {
+    "1m": {
+      "base": [
+        "US-Iran talks stay stuck; Hormuz stays mostly shut and Brent trades $85 to $98.",
+        "The BOJ hikes in December; US yields stay near 4.7% (2-year) and 4.9% (10-year).",
+        "Russia keeps up mass strikes; no Russia-Ukraine ceasefire by year-end, and no NATO-Russia clash (12.5%).",
+        "EU gas storage falls toward 60% by early January."
+      ],
+      "risks": [
+        "An Iranian mine sinks a tanker or hits a US ship, and Brent tops $100.",
+        "A Russian missile hits Polish territory again and Poland shoots it down under looser rules.",
+        "Ebola spreads beyond eastern DRC to a neighboring capital."
+      ]
+    },
+    "6m": {
+      "base": [
+        "Europe exits winter with low storage and pays more for summer LNG refills.",
+        "Asian refiners keep cutting Gulf exposure; Atlantic Basin oil and LNG win new contracts.",
+        "US-Asia chip tariffs rise in steps; Korea and Taiwan subsidize to hold investment."
+      ],
+      "risks": [
+        "The Gulf war becomes a regional war involving Kuwait and Saudi ground forces.",
+        "A Japanese bond sell-off spills into global long rates.",
+        "Mediterranean migrant arrivals surge in spring and split the EU."
+      ]
+    },
+    "2y": {
+      "base": [
+        "NATO's eastern flank runs a permanent active air-defense posture.",
+        "Gulf energy exports run partly through bypass pipelines and away from Hormuz.",
+        "European governments lean right and spend more on defense and borders."
+      ],
+      "risks": [
+        "Ebola becomes endemic in eastern DRC.",
+        "Resource nationalism in Indonesia and West Africa cuts nickel and gold supply.",
+        "A Ukraine settlement splits Europe and the US."
+      ]
+    },
+    "5y": {
+      "base": [
+        "Energy security rests on diverse LNG, nuclear and storage, with less reliance on Gulf chokepoints.",
+        "AI compute grows where permits and power are easiest, not where demand is.",
+        "States take larger stakes in mines and keep strategic metal stocks."
+      ],
+      "risks": [
+        "Debt stress in Japan and the US if long yields hold above 5.5%.",
+        "Permanent loss of free passage at Hormuz and Bab el-Mandeb.",
+        "Copper and nickel shortfalls slow grid and EV buildouts."
+      ]
+    }
+  }
+}
