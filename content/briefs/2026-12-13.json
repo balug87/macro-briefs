@@ -1,0 +1,235 @@
+{
+  "weekId": "2026-12-13",
+  "title": "Nvidia shipment review rattles Taiwan as Hormuz stays shut and EU gas storage drops to 62%",
+  "published": "2026-12-13",
+  "timezone": "Europe/Prague",
+  "weekLabel": "13–19 Dec 2026",
+  "topMovers": [
+    {
+      "magnitude": "Taiex -2,000+ pts",
+      "label": "Nvidia's shipment review hits Taiwan stocks",
+      "cause": "Nvidia disclosed a review of its shipments and said it cannot meet its earnings-report deadline. The Taiex fell more than 2,000 points, about 5% early in the session (Focus Taiwan, The Defiant). A separate report says at least 300 companies routed $108m of Nvidia GPUs to Russia despite sanctions (Tom's Hardware). Polymarket still prices an AI bubble burst in 2026 at 20.1% and Google as best AI model at end-December at 84.5%.",
+      "tone": "down",
+      "domain": "ai"
+    },
+    {
+      "magnitude": "Brent $92.98",
+      "label": "Hormuz stays shut as the US disables a blockade-runner",
+      "cause": "The US disabled a tanker trying to run its Iran blockade as Hormuz talks stall (CNBC); a US strike on an Angola-flagged tanker in the Gulf of Oman was also reported. An Indian supertanker was attacked off the UAE. Hormuz logged 3 transits on Nov 29 (7-day average 1.7) against a 86.6 baseline. Brent is $92.98 against $91.80 a week ago and WTI $84.42 against $84.06. Polymarket puts a US-Iran effective ceasefire by Dec 31 at 86%, but only 67% that it holds through Dec 15.",
+      "tone": "down",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "66% to 61.9%",
+      "label": "EU gas storage drops 4.1 points in a week",
+      "cause": "EU gas storage fell to 61.9% on Dec 4 from 66.0% on Nov 27. US crude stocks rose 3.3 Mb to 422.2 Mb while the US SPR fell another 3.0 Mb to 270.5 Mb (week to Nov 27). Bangladesh is covering Qatar LNG disruption with short-term deals (Bonik Barta), and ADNOC's Hormuz-bypass pipeline is 50% complete.",
+      "tone": "down",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "8 hostages dead",
+      "label": "Barrick shuts Reko Diq after a car-bomb and hostage attack",
+      "cause": "Militants attacked Barrick's Reko Diq copper-gold project in Balochistan with a car bomb and took hostages. Eight hostages died and dozens were reported held at one point; Barrick suspended then shut the mine (Global News, Daily Times). Pakistan blames India, which rejects the claim (Al Jazeera, News On AIR). Two South Africans and an Australian were among the dead.",
+      "tone": "down",
+      "domain": "natural_resources"
+    },
+    {
+      "magnitude": "88 to 84",
+      "label": "Ukraine stays Critical as Europe drafts peace-talks framework",
+      "cause": "Ukraine eased four points but remains the only Critical country. ACLED month-to-date deaths rose from 3,746 to 5,340. Europe outlined a Russia peace-talks framework with a sanctions 'snapback' mechanism (Politico via Kyiv Independent), the CIA chief said Putin is unlikely to end the war this winter and sees a spring opening, and Ukrainian intelligence says Russia has stockpiled 450 Kalibr missiles and up to 10 Oreshniks. Polymarket puts a NATO-Russia clash by Dec 31 at 11%.",
+      "tone": "down",
+      "domain": "war"
+    },
+    {
+      "magnitude": "10y 5.08%",
+      "label": "Yields climb while Bitcoin slides and gold rises",
+      "cause": "The US 10-year yield rose to 5.08% (Dec 3) from 4.94% (Nov 27) and the 2-year to 4.86% from 4.69%. Bitcoin fell from $60,258 to $47,337 (-21%) and Ethereum from $1,677 to $1,472 (-12%), while gold rose 2.5% to $3,793. The Fear & Greed index moved from 50.8 to 55.1, Neutral, and the VIX eased from 23.8 to 21.7.",
+      "tone": "watch",
+      "domain": "public_policy"
+    }
+  ],
+  "domains": {
+    "energy": {
+      "summary": "Source: World Monitor crawlable-live-pulse-2026-12-07.json (captured Dec 7, 05:45 Prague time), compared with the Nov 30 pulse. It is the newest pulse published, so it misses Dec 7 to Dec 13. The quote block's timestamp field still reads Nov 24, but prices differ from last week's pulse, so treat quote dates as unverified. Oil edged up with Hormuz still closed, while Europe's gas buffer fell fastest in weeks.",
+      "cascadingImpacts": [
+        "Hormuz at 1.7 transits a day against 86.6 normal + US blockade enforcement on tankers + attacks off Oman and the UAE → Gulf exports reroute or stall → ADNOC's bypass pipeline (50% built) and Atlantic Basin crude gain strategic value",
+        "EU storage down 4.1 points in a week to 61.9% + Qatar LNG disruption + Hungary's plan to end Russian gas by Nov 2027 → a tighter winter balance → short-term LNG deals and more state price intervention"
+      ],
+      "bullets": [
+        "Brent $92.98 (+1.3% vs last week's pulse), WTI $84.42 (+0.4%), US natural gas $3.53 (+2.2%).",
+        "EIA via World Monitor, week to Nov 27: US crude 422.2 Mb (+3.3 Mb, fifth weekly build); SPR 270.5 Mb (-3.0 Mb; 283.0 Mb on Oct 9); refinery runs 17.4 mb/d; US gas storage 3,834 Bcf.",
+        "EU gas storage 61.9% on Dec 4, down from 66.0% on Nov 27.",
+        "TotalEnergies approved the Teja and Pepulut gas development to supply Malaysia LNG; Petronas reported more oil finds offshore Suriname; ADNOC's XRG and MidOcean are in talks on an approach for Australia's Santos (Bloomberg via Reuters).",
+        "South Korea lifted its 2027 climate budget to KRW 25.2tn, focused on solar and storage (SMM)."
+      ]
+    },
+    "ai": {
+      "summary": "AI's biggest supplier became a source of market stress. Nvidia's shipment review and missed earnings-report deadline sent Taiwan's index down about 5% at the open on Dec 7. Sanctions leakage (GPUs reaching Russia) and regulatory choices (UK rejects a new AI law; Marine Le Pen wants labelling rules the EU already has) ran alongside.",
+      "cascadingImpacts": [
+        "Nvidia shipment review + a late earnings report → doubt about GPU channel integrity → Taiwan, Korea and Japan chip names sell off and export-control pressure grows",
+        "$108m of GPUs routed to Russia via 300+ companies → tighter transshipment checks → slower shipments through Asian hubs, with Vietnam positioning as a chip supply-chain centre (Koreabizwire)"
+      ],
+      "bullets": [
+        "Taiex fell more than 2,000 points; stocks fell 5% early on Dec 7 (Focus Taiwan, The Defiant, Seeking Alpha).",
+        "Nvidia said it cannot meet the deadline for its earnings report (Modern Ghana, citing wire reports).",
+        "UK business secretary rejected calls for a new AI law, saying rules could restrict access to advanced models (The Guardian).",
+        "Polymarket: Google best AI model at end-December 84.5%; AI bubble burst in 2026 20.1%; Jensen Huang out as Nvidia CEO by Dec 31 11.5%.",
+        "Taiwan's World Monitor risk score is 31 (Normal); Polymarket puts a China invasion of Taiwan by June 30, 2027 at 5% and a blockade at 6%."
+      ]
+    },
+    "war": {
+      "summary": "The Gulf and Ukraine stayed the core fronts. Iran's score fell 70 to 64 and Yemen's 80 to 76 as ceasefire talk persisted, yet the US still disabled a tanker, a Houthi drone hit a Riyadh tower, and ships were attacked off the UAE. Ukraine eased from 88 to 84 but remains Critical. Month-to-date ACLED deaths rose sharply in the Sahel and Horn of Africa.",
+      "cascadingImpacts": [
+        "Houthi strike on Riyadh + attacks off the UAE and Oman + US blockade enforcement → Gulf states ask for outside help (Turkey responding to Saudi requests) → more states drawn in and oil risk premium stays",
+        "Reko Diq attack + Pakistan blaming India + India-Pakistan ACLED events at 2,329 month-to-date → miners and insurers reprice Balochistan → copper and gold project delays and bilateral tension"
+      ],
+      "bullets": [
+        "Risk scores (v14, vs Nov 30): Ukraine 84 (88), Yemen 76 (80), Israel 70, Mexico 70, Pakistan 70, Syria 70, Iran 64 (70), Russia 64 (71), Lebanon 61 (69).",
+        "Biggest score rises: Poland 32 to 49, Japan 7 to 28, China 41 to 49, Taiwan 20 to 31, South Korea 14 to 26. Falls: Germany 33 to 16, France 31 to 16, UK 33 to 19, Türkiye 51 to 37. World Monitor gives no cause; v14 recalibration may explain part.",
+        "ACLED month-to-date deaths (Nov 1 on) vs a week earlier: Ukraine 5,340 (3,746), Red Sea 3,071 (2,553), Horn of Africa 1,447 (824), Sudan 1,290 (934), Nigeria 876 (629), Sahel 552 (280), Myanmar 486 (295), Gaza 152 (103), Hormuz-Gulf 101 (67), Iran-Israel 75 (51).",
+        "Lebanon: Hezbollah supporters blocked roads and clashed with security forces in Beirut; the president called for calm. Israel killed the chief of Hamas's armed wing in Gaza (Reuters).",
+        "Haiti: El Salvador sent soldiers against gangs. Military air tracking shows 52 aircraft, 9 in the Iran theater.",
+        "Polymarket: Israel-Iran ceasefire holds through Dec 31 83.5%; Netanyahu out by end-2026 88.5%; Houthis enter Saudi Arabia by Dec 31 13%."
+      ]
+    },
+    "food": {
+      "summary": "Grain markets were calm while hunger risk concentrated in conflict zones. Wheat slid to a near two-week low on a stronger supply outlook (Bloomberg). Famine fears persist in Sudan, where the UN chief said 10 countries meddle in the war, and El Niño drought is straining Pacific islands.",
+      "cascadingImpacts": [
+        "Sudan deaths +38% month-to-date + drone strikes damaging UN aid sites + famine warnings → aid access shrinks → displacement and a larger food appeal",
+        "El Niño drought in Fiji and Tonga (water and kava restrictions) + higher fuel costs → import dependence rises → pressure on small-island budgets"
+      ],
+      "bullets": [
+        "Wheat hit a near two-week low on supply outlook (Bloomberg Markets, Dec 7).",
+        "Vietnam coffee steady at 71,700 to 72,800 VND/kg on Dec 6.",
+        "Portugal: 340,000 families need help to eat (Dec 6). Bahamas fuel costs keep prices high despite cooler inflation.",
+        "Uzbekistan annual inflation rose to 7% in November. Malaysia's think tank says its sugar subsidy hurts poor households.",
+        "This pulse carries no fertilizer or rice price series, so Hormuz's effect on fertilizer is a risk, not a measured move."
+      ]
+    },
+    "transport": {
+      "summary": "Chokepoint data (latest official day Nov 29, with a lag) shows Hormuz at 3 transits and the Black Sea gateways nearly empty, while Atlantic and European routes were busier. Tanker attacks extended from the Gulf to Oman and the UAE.",
+      "cascadingImpacts": [
+        "Bosphorus 1 transit on Nov 29 (7-day average 43.4 vs 92.5 baseline) + Kerch at 0 after a bridge strike → Black Sea trade stays impaired → grain and fuel shipping reroute via land and rail",
+        "Cape of Good Hope +4.2% and Gibraltar +8.1% week on week + Bab el-Mandeb 25.4 vs 33.5 baseline → longer voyages stay normal → higher freight and insurance on Asia-Europe trade"
+      ],
+      "bullets": [
+        "Hormuz: score 85 (Red), 3 transits Nov 29, 7-day average 1.7 vs 86.6 baseline, -36.8% week on week.",
+        "Kerch: score 70 (Red), 0 transits. Bosphorus: 1 transit Nov 29.",
+        "Suez 41 (7-day 42.1, baseline 38.3, -7.5% w/w); Panama 27 (baseline 31.1, congestion High); Malacca 204; Taiwan Strait 198; Dover Strait +18.3% w/w.",
+        "US strikes disabled an Angola-flagged tanker in the Gulf of Oman; an Indian supertanker was attacked off the UAE.",
+        "Rail: Tajikistan's freight turnover rose 10% in ten months; South Africa-Zimbabwe R15.2bn rail link; Turkmenistan completed a paperless e-TIR shipment on the China-Central Asia corridor."
+      ]
+    },
+    "logistics": {
+      "summary": "Supply chains adapted around the Gulf. Asia is buying LNG on short contracts, tankers and newbuild LNG carriers keep entering service, and port and corridor investments continue. Internet outages stayed minor: 3 recent events and none ongoing.",
+      "cascadingImpacts": [
+        "Qatar LNG disruption + Bangladesh's short-term deals + EU storage falling → spot LNG competition between Asia and Europe → higher cargo prices and contract shifts",
+        "Sanctions on Nvidia GPU transshipment + Vietnam's rise as a chip hub → more compliance checks → slower electronics logistics through Southeast Asia"
+      ],
+      "bullets": [
+        "QatarEnergy newbuild LNG vessels 'Al Mazrooah' and 'Qaffal' named (Cyprus Shipping News); Cyprus and Greece seized assets in an LNG terminal probe.",
+        "Djibouti seeks a bigger East African feeder role; Azerbaijan and Central Asian transport links expand.",
+        "Hong Kong's Gold Exchange will admit Chinese and overseas firms as associate members (SCMP).",
+        "Internet outages: the latest was a power outage across Tahiti on Dec 3; none ongoing."
+      ]
+    },
+    "demographics": {
+      "summary": "Health and displacement pressure grew. Violence in DR Congo is worsening the Ebola outbreak (WHO chief) and a traveller returning from DRC was tested in Australia. Deportations and sea crossings kept rising.",
+      "cascadingImpacts": [
+        "Fighting in DR Congo + derailed Ebola response + travellers tested abroad → wider surveillance and border checks → travel and aid disruption in East and Central Africa",
+        "US deportations to Africa and the Dominican Republic's near 10,000 deportations in eight days → strained host-country facilities (a fire injured deportees in the Central African Republic) → more migration and welfare pressure"
+      ],
+      "bullets": [
+        "Ebola in DR Congo: WHO says violence is making the outbreak worse; UN News reports fighting derailed the response.",
+        "Dominican Republic deported nearly 10,000 people in eight days. 23 migrants including four children died off Tunisia.",
+        "Mauritius is looking to migrants to fill jobs; the UN migration agency is extending support to US deportees in Cameroon.",
+        "ACLED Haiti deaths month-to-date 290 (212 a week earlier); Salvadoran soldiers deployed against gangs."
+      ]
+    },
+    "public_policy": {
+      "summary": "Policy risk centered on rates, debt and elections. US long yields rose 14 basis points in a week and world government debt reached $119.6tn, with Europe preparing a sanctions 'snapback' mechanism for Russia. Several governments extended or contested power.",
+      "cascadingImpacts": [
+        "Higher US yields (10y 5.08%) + world debt $119.6tn + Bitcoin down 21% → tighter financial conditions → pressure on leveraged sectors and on emerging-market budgets (Senegal, DRC, Gabon, Côte d'Ivoire debt and IMF talks)",
+        "Europe's snapback sanctions plan + France's push for sanctions on fuel shipments to Russia + Hungary exiting Russian gas by Nov 2027 → tougher energy sanctions architecture → more complex European gas and oil sourcing"
+      ],
+      "bullets": [
+        "US Treasury (Dec 3): 3-month 4.34%, 2-year 4.86%, 10-year 5.08%, 30-year 5.42%; 10y-2y spread 22bp (25bp a week earlier).",
+        "World debt clock $119.61tn vs $119.43tn a week ago (+$181bn); the Nov 10 reseed means earlier weeks are not comparable.",
+        "Gambia's Barrow secured a third term; Thailand's PM faces a no-confidence vote; Guinea-Bissau's junta pushed elections to 2028; thousands protested in Mexico over election rules.",
+        "Venezuela: Washington warned Machado not to touch oil deals signed with Venezuela; the UN Security Council stalled the UN chief election.",
+        "Polymarket: Hegseth out by Dec 31 11.5%; measles 10,000+ US cases in 2026 17.2%."
+      ]
+    },
+    "natural_resources": {
+      "summary": "Gold held near $3,800 and copper near $5.59/lb while mining security became the dominant story. Barrick shut Reko Diq in Pakistan after an attack, Guinea's mining ban worries West Africa, and exploration moved on rare earths in Chile. The US SPR kept drawing.",
+      "cascadingImpacts": [
+        "Reko Diq shut + Guinea's mining ban + Myanmar mining-pollution protests in Thailand → riskier supply from frontier jurisdictions → higher insurance, security spend and longer project timelines",
+        "Gold at $3,793 (+2.5%) + Hong Kong widening gold exchange membership + Niger's first Türkiye-run gold pour → more gold flowing through Asia and Africa hubs → closer scrutiny of refining and trade"
+      ],
+      "bullets": [
+        "Gold $3,793.40 (+2.5% vs $3,700.20); copper $5.59/lb (-0.8% vs $5.63).",
+        "Barrick Reko Diq (Pakistan) shut after the attack; Sherritt, the Canadian miner partnered with Cuba, agreed a million-dollar bailout to survive (CiberCuba).",
+        "Chile: rare-earth companies target an area larger than Mexico City in the south (Mongabay). New Zealand fast-tracked expansion of its largest ironsand mine.",
+        "Indonesia says new natural resource reserves keep being discovered (Prabowo); Mozambique pitched critical minerals at the US-Africa Summit.",
+        "US SPR 270.5 Mb, down 12.5 Mb since Oct 9; Vale pitched iron-ore quality and logistics as its edge."
+      ]
+    }
+  },
+  "cascadingImpacts": [
+    "Nvidia shipment review + GPU leakage to Russia + a 5% Taiex drop → AI hardware supply chains face scrutiny → tighter export-control enforcement and volatility across Taiwan, Korea and Japan",
+    "Hormuz at 1.7 transits a day + US blockade enforcement + EU gas storage down 4.1 points → oil and gas risk premia persist into mid-winter → governments lean on LNG deals, bypass pipelines and reserves",
+    "US 10y yield 5.08% + Bitcoin -21% + world debt $119.6tn → tighter financial conditions → emerging-market budget stress while gold holds near $3,800",
+    "Reko Diq shut + Guinea's mining ban + Pakistan-India accusations → frontier mining risk rises → copper, gold and critical-mineral supply plans slip"
+  ],
+  "outlooks": {
+    "1m": {
+      "base": [
+        "Hormuz stays mostly shut; Brent trades $85 to $100 while US-Iran ceasefire talks continue.",
+        "Nvidia files its overdue report and Taiwan stocks stabilise, with chip volatility staying high.",
+        "EU gas storage falls toward 55% by early January.",
+        "Russia keeps up strikes; no Russia-Ukraine ceasefire by year-end and no NATO-Russia clash (11%)."
+      ],
+      "risks": [
+        "A tanker sinking or a ship hit in the Gulf pushes Brent over $100.",
+        "Nvidia's review widens into export-control action against Asian distributors.",
+        "Ebola reaches a neighbouring capital."
+      ]
+    },
+    "6m": {
+      "base": [
+        "Europe exits winter with low storage and pays more to refill in summer.",
+        "Asian buyers diversify to Atlantic Basin crude and LNG; bypass pipelines advance.",
+        "Chip-channel checks become permanent; supply shifts toward Vietnam and other hubs."
+      ],
+      "risks": [
+        "The Gulf war spreads to Saudi territory.",
+        "Long yields above 5% trigger a debt or crypto stress event.",
+        "A spring Ukraine negotiation opening fails and the war escalates."
+      ]
+    },
+    "2y": {
+      "base": [
+        "Gulf exporters route a larger share of oil around Hormuz.",
+        "Europe completes its exit from Russian gas and relies on LNG and storage.",
+        "Mining projects in unstable jurisdictions carry heavier security and insurance costs."
+      ],
+      "risks": [
+        "Ebola becomes endemic in eastern DRC.",
+        "Resource nationalism in Indonesia and West Africa cuts nickel and gold supply.",
+        "A Ukraine settlement splits Europe and the US."
+      ]
+    },
+    "5y": {
+      "base": [
+        "Energy security rests on diverse LNG, nuclear and storage rather than a few chokepoints.",
+        "AI compute grows where power and permits are easiest, under stricter chip-tracking rules.",
+        "States hold larger stakes in mines and strategic metal stocks."
+      ],
+      "risks": [
+        "Debt stress forces rapid fiscal tightening in major economies.",
+        "A Taiwan Strait crisis cuts advanced-chip supply.",
+        "Climate and drought shocks repeat across food-importing small states."
+      ]
+    }
+  }
+}
