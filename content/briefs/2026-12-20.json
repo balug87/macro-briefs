@@ -1,0 +1,234 @@
+{
+  "weekId": "2026-12-20",
+  "title": "Brent falls 10% as Hormuz eases slightly, while EU gas drops to 58% and cyber outages hit Asia",
+  "published": "2026-12-20",
+  "timezone": "Europe/Prague",
+  "weekLabel": "20–26 Dec 2026",
+  "topMovers": [
+    {
+      "magnitude": "Brent -9.8% / Gas +11%",
+      "label": "Crude sells off while natural gas spikes",
+      "cause": "Brent fell 9.8% WoW to $83.88 and WTI dropped 7.7% to $77.93 as Hormuz's disruption score eased from 85 to 70 and official transits edged up from 1.7 to 2.7/day (live monitor: 16 in, 17 out in 24h, 15 dark outbound). Violence still flared: UKMTO reported a tanker hit and set alight off Oman's Limah, and Iran claimed five tankers hit mines while CENTCOM said primary lanes are clear. US natural gas jumped 11.0% to $3.92.",
+      "tone": "watch",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "S&P -3.2% / 10y -20 bp",
+      "label": "Equities slide and Treasuries rally ahead of Fed hike odds",
+      "cause": "The S&P 500 fell 3.2% WoW to 7,066 and the Nasdaq dropped 2.5% to 23,588 as VIX rose 7.3% to 23.25 and World Monitor's Fear & Greed index eased from 55.1 to 49.6. Treasury yields dropped across the belly and long end (10-year -20 bp to 4.88%, 2-year -12 bp to 4.74% on Dec 11), even as Polymarket prices a 77.5% chance of a 25 bp Fed hike in January 2027 ($14m volume).",
+      "tone": "down",
+      "domain": "public_policy"
+    },
+    {
+      "magnitude": "61.9% to 58.0%",
+      "label": "EU gas storage drops another 3.9 points in one week",
+      "cause": "European gas storage fell from 61.9% on Dec 4 to 58.0% on Dec 11, an 8.0-point drawdown in two weeks. In the US (EIA week to Dec 4), commercial crude rose for a sixth straight week to 424.6 Mb (+2.4 Mb) while the SPR fell another 3.4 Mb to 267.1 Mb (down 15.9 Mb since Oct 9).",
+      "tone": "down",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "89.5% ceasefire odds",
+      "label": "Israel's new government shifts tone as Gulf diplomacy builds",
+      "cause": "Israel's new Eisenkot government and Foreign Minister Yair Lapid vowed to end diplomatic isolation, acknowledged Gaza's human tragedy, and restored ties with Spain and Ireland while preparing for Trump talks. Saudi Arabia urged Iran de-escalation and Libya offered to host US-Iran talks; Polymarket lifted odds that the Israel-Iran ceasefire holds through Dec 31 from 83.5% to 89.5% ($69m volume).",
+      "tone": "up",
+      "domain": "war"
+    },
+    {
+      "magnitude": "Outages & cyber hits",
+      "label": "Microsoft outage grounds IndiGo; cyberattacks hit LG and Japan IPO",
+      "cause": "A global Microsoft outage forced IndiGo, India's largest airline, to cancel hundreds of flights (CNBC). Separate cyberattacks halted LG Energy Solution plants and scrapped Japan's biggest planned IPO (Crypto Briefing), while SoftBank dropped a data center startup over China chip links and Nvidia's shipment review rippled across Taiwan's non-TSMC supply chain (DigiTimes).",
+      "tone": "down",
+      "domain": "ai"
+    },
+    {
+      "magnitude": "Belgium PM resigns",
+      "label": "European fiscal strain meets G20 tariff friction",
+      "cause": "Belgium's prime minister resigned after coalition talks failed to agree on a cost-cutting budget (Irish Times). At the G20, US-Mexico trade deal prospects faded under fresh Washington tariff pressure (Reuters), though Canada and India sealed a tariff pact, Egypt secured $2.3bn in IMF funding, and Boeing unveiled an order for up to 20 jets ahead of a US-Vietnam trade deal.",
+      "tone": "down",
+      "domain": "public_policy"
+    }
+  ],
+  "domains": {
+    "energy": {
+      "summary": "Source: World Monitor crawlable-live-pulse-2026-12-14.json (captured Dec 14, 05:51 Prague time), compared with the Dec 7 pulse. It is the newest published pulse, so it misses Dec 14–20. The quote block's timestamp still reads Nov 24, though prices updated from last week's pulse (treat quote dates as unverified). Crude dropped nearly 10% as Hormuz transits ticked up slightly, while natural gas tightened sharply across the US and Europe.",
+      "cascadingImpacts": [
+        "Hormuz official transits at 2.7/day vs 86.3 baseline + tanker struck off Oman + US SPR down to 267.1 Mb → crude eases on ceasefire hopes but physical buffers keep shrinking → Exxon's $45bn LNG push (Mozambique, PNG) and Guyana's 1.1 mb/d output gain strategic weight",
+        "EU gas storage down 3.9 points to 58.0% + US nat gas up 11% to $3.92 + European return to fossil fuels (OilPrice) → steeper winter drawdown → higher utility bills, industrial lobbying against EU carbon costs (Italy), and faster LNG import terminal buildout (Iraq, Azerbaijan)"
+      ],
+      "bullets": [
+        "Brent $83.88 (-9.8% WoW), WTI $77.93 (-7.7%), US natural gas $3.92 (+11.0%).",
+        "EIA via World Monitor (week to Dec 4): US commercial crude 424.6 Mb (+2.4 Mb, sixth consecutive weekly build); SPR 267.1 Mb (-3.4 Mb; down from 283.0 Mb on Oct 9); refinery runs 17.4 mb/d; US gas storage 3,811 Bcf (-23 Bcf).",
+        "EU gas storage fell to 58.0% on Dec 11, down from 61.9% on Dec 4 and 66.0% on Nov 27.",
+        "ExxonMobil hit 1.1 mb/d in Guyana while its newest block sits in limbo over the Venezuela dispute (OilPrice, Gulf News), and is set to approve major LNG plants in Mozambique and Papua New Guinea in a $45bn gas push (FT/Reuters).",
+        "Azerbaijan targeted global LNG with a $1.65bn US gas investment (AzerNews); Wood won the PMC contract for Iraq's first LNG import terminal; Iraq said it will stay in OPEC despite quota deadlock and stalled Baghdad-Kurdish oil revenue talks (Bloomberg, The National).",
+        "US told Riyadh there will be no final Saudi nuclear power deal until Saudi Arabia recognises Israel (Awani); Sinopec completed an underwater pipeline pull-in for Uganda's oil project; Mozambique issued a 4-city diesel shortage warning."
+      ]
+    },
+    "ai": {
+      "summary": "Operational fragility dominated tech and AI: a global Microsoft outage disrupted aviation, cyberattacks halted battery manufacturing and scrapped Japan's largest planned IPO, and export-control and supply-chain friction stayed acute around Nvidia and China-linked compute.",
+      "cascadingImpacts": [
+        "Global Microsoft outage + cyberattacks on LG Energy Solution and Japanese IPO issuers + Australian PM warning on AI-linked cyberwaves → enterprise and sovereign focus shifts from pure model capability to operational resilience → tighter cyber-control laws and slower infrastructure rollouts",
+        "Nvidia shipment review hitting Taiwan's non-TSMC supply chain + SoftBank dropping a data center startup over China chip links + US-China sanction risk (24% by Dec 31 on Polymarket) → bifurcated compute supply chains → higher compliance overhead and rising sovereign AI funds (Qatar $3bn)"
+      ],
+      "bullets": [
+        "Nvidia's review continued to impact Taiwan's hardware supply chain outside TSMC (DigiTimes via Crypto Briefing), while SoftBank exited a data center startup over China chip links.",
+        "Cyberattacks halted LG Energy Solution plants and scrapped Japan's biggest planned IPO (Crypto Briefing); Australia's prime minister urged human control of AI amid a wave of cyberattacks (Reuters) as Australia passed a sweeping online safety law.",
+        "Polymarket priced Google as best AI model at end-December at 88.5% (up from 84.5%), a next Gemini Pro release by Dec 31 at 11.1%, Indiana enacting a data center moratorium by end-2027 at 20.0%, and OpenAI IPO market cap >= $1.5T by end-2027 at 16.4%.",
+        "Compute rental markets on Polymarket priced average Ornn B200 above $9/hr in Dec at 13.5% and B300 above $12/hr in Jan 2027 at 23.5%.",
+        "Qatar's $3bn fund targeted homegrown AI ventures (Gulf Times); Fitch flagged that Emerging Asia's 2027 AI push faces investment and supply-chain constraints; an Africa youth survey showed daily AI use ranging from 57% in Rwanda to 13% in Congo-Brazzaville."
+      ]
+    },
+    "war": {
+      "summary": "Note: World Monitor's ACLED crisis tables rolled to December-to-date (referencePeriod 2026-12-01), so raw event counts are not directly comparable to last week's full-November totals. Diplomatic channels opened around Israel and Iran even as kinetic strikes continued in Hormuz, Yemen, Ukraine, and Sudan.",
+      "cascadingImpacts": [
+        "Israel's new Eisenkot-Lapid government + Saudi de-escalation push + Libya's offer to host US-Iran talks → ceasefire odds hold near 90% → oil war premium compresses, though rogue or proxy tanker strikes off Oman keep tail risk high",
+        "Russia placing Sarmat nuclear missiles on combat duty + UK warning of intensified strikes on Ukraine and Europe + German €3bn Patriot purchase → European rearmament accelerates → defense pulls skilled labor from Germany's auto sector and Rheinmetall eyes Japan as an export hub"
+      ],
+      "bullets": [
+        "Top instability scores: Yemen 76 (unchanged, geo-convergence leader at 70), Ukraine 73 (-11), Syria 71 (+1), Israel 70, Mexico 70, Pakistan 70, Iran 66 (+2), Afghanistan 65 (+5), Russia 61 (-3). Poland dropped sharply from 49 to 14 (-35), Japan 28 to 19, South Korea 26 to 19, Taiwan 31 to 25, China 49 to 44.",
+        "Middle East: UKMTO reported a tanker struck and set alight off Oman leaving Hormuz; Iran claimed five tankers hit mines (CENTCOM denied) and said IRGC targeted a US drone comms center in Kuwait and downed an MQ-9 over eastern Hormuz. Polymarket priced Israel-Iran ceasefire through Dec 31 at 89.5% (+6 pts), US-Iran effective ceasefire through Dec 15 at 77.5%, and full Iran airspace closure by Dec 31 at 29.5%.",
+        "Israel: New PM Gadi Eisenkot prepared for Trump talks and FM Yair Lapid vowed to end diplomatic isolation and restored ties with Spain and Ireland, while police arrested 30 in Netanyahu-linked protests.",
+        "Ukraine & Europe: Putin agreed to a holiday ceasefire (Moscow Times) yet claimed Sarmat nuclear-capable missiles are on combat duty, and a Russian drone damaged a Zaporizhzhia hospital. The UK warned it is 'highly likely' Russia will intensify the war and attacks on Europe; Germany approved €3bn in military purchases (mostly Patriots); Taiwan quadrupled its US advisory budget to embed Pentagon expertise year-round.",
+        "Yemen & Africa: Four Houthi ballistic missiles targeted Marib while Yemen's army claimed 271 Houthi fighters killed in 1,057 strikes and Saudi strikes killed civilians. In Sudan, CIR reported warring parties using starvation as a weapon of war while a UN arms embargo stalled. UCDP (Oct candidate release) still lists 18 active wars led by Ukraine (6,194 deaths), Yemen (1,563), Sudan (692), and Nigeria (659); military air tracker logged 63 aircraft globally (10 Iran theater, 5 Korea, 2 Baltic)."
+      ]
+    },
+    "food": {
+      "summary": "Food stress stayed concentrated in conflict zones and El Niño-hit Pacific islands, alongside local processing bottlenecks in South Asia and Southern Africa.",
+      "cascadingImpacts": [
+        "Sudan warring parties weaponizing starvation + stalled UN arms embargo + fighting cutting off DRC health evacuations → acute humanitarian food deficits in East and Central Africa → higher refugee flows into neighbors such as CAR",
+        "El Niño drought gripping Tonga and keeping Palau at high drought risk → Pacific island staple vulnerability → growing calls for climate finance and external agricultural aid"
+      ],
+      "bullets": [
+        "The Centre for Information Resilience reported Sudan's warring parties are using starvation as a weapon of war (Dabanga Sudan), while Malawians face acute household food-access strain (Times Group Malawi).",
+        "El Niño drove severe drought in Tonga and kept Palau at high drought risk despite recent rain (PINA, Island Times); Tuvalu called for climate finance and technology to protect island food security.",
+        "In Pakistan, sugar mills in Sindh threatened to shut down within 24 hours over a Rs500 sugarcane price dispute (Profit/Pakistan Today).",
+        "IFC provided Sharia-compliant financing to bolster food security and jobs in Tajikistan, and USDA awarded $700k to strengthen agricultural workforce development in Micronesia."
+      ]
+    },
+    "transport": {
+      "summary": "Aviation took a sharp IT-driven hit in India while defense-industrial shifts reshaped European auto labor and trade diplomacy unlocked new commercial aircraft orders.",
+      "cascadingImpacts": [
+        "Global Microsoft outage grounding hundreds of IndiGo flights → single-vendor cloud concentration exposed in high-growth aviation markets → airlines face pressure to build multi-cloud and offline dispatch fallbacks",
+        "German auto industry layoffs feeding surging defense orders (BigGo Finance) → structural reallocation of European industrial labor → faster defense ramp at the expense of legacy auto capacity"
+      ],
+      "bullets": [
+        "India's largest airline, IndiGo, cancelled hundreds of flights amid a global Microsoft outage (CNBC, Tech Portal).",
+        "Boeing unveiled an order for up to 20 jets on the eve of a US-Vietnam trade pact (CNBC); Somalia relaunched its national airline after a 35-year hiatus (Al Jazeera).",
+        "Germany's surging defense orders are absorbing laid-off auto industry workers as a 'talent reservoir' amid tight skilled-labor supply.",
+        "ADB estimated rail connectivity could cut Bhutan's cargo transport costs by up to 76% (BBS); Indonesia pitched EV battery projects to UAE investors; Green SM launched pure-electric taxis in Sweden (its 10th market)."
+      ]
+    },
+    "logistics": {
+      "summary": "Maritime chokepoints improved modestly outside the two active war zones (Hormuz and Kerch both remain Red at 70). Taiwan Strait, Cape of Good Hope, and Gibraltar all improved from Yellow to Green, while Bosphorus transits fell 18% under high congestion.",
+      "cascadingImpacts": [
+        "Hormuz still Red (70) at 2.7 official transits/day + dark outbound sailings (15 in 24h) + Bosphorus down 18.1% WoW → elevated war-risk insurance and opaque tanker routing → longer voyages and higher working-capital needs for Gulf and Black Sea shippers",
+        "US-Mexico G20 trade talks stalling under tariff pressure + Canada-India and US-Vietnam pacts advancing → trade corridors continue to re-route around US tariff walls → Southeast Asian and Malaysian chip exporters screen for tariff-exemption upside"
+      ],
+      "bullets": [
+        "Chokepoints (official 7d avg to Dec 6 vs baseline): Hormuz Red (70, down from 85) at 2.7/day vs 86.3 (+58.3% WoW; live monitor 16 in / 17 out in 24h, 1.54 mb/d oil 7d + 1.19 mb/d bypass 7d); Kerch Strait Red (70) at 0.3/day vs 13.8 (-33.3% WoW).",
+        "Bab el-Mandeb Yellow (40) at 30.0/day vs 33.4 (+18.0% WoW, 8.09 mb/d oil 7d); Bosphorus Yellow (30, High congestion) at 35.6/day vs 92.4 (-18.1% WoW); Suez Green (15) at 47.6/day vs 38.4 (+12.9% WoW).",
+        "Taiwan Strait (234.9/day), Cape of Good Hope (69.1/day, High congestion), and Gibraltar (134.7/day, High congestion) all improved from Yellow to Green (15). Panama stayed Green (15) with High congestion and 1 AIS disruption (27.9/day vs 31.2).",
+        "Trade & port security: US-Mexico G20 deal looked unlikely amid tariff pressure (Reuters), while Pakistan neared a US tariff deal, Canada and India sealed a tariff agreement, Romania's Constanța port bought four US drones for Black Sea security (gCaptain), and Honduras launched a 24/7 maritime port fusion center."
+      ]
+    },
+    "demographics": {
+      "summary": "Acute public-health and disaster shocks hit China and DR Congo, while structural demographic divergence widened between low-birth-rate economies and Central Asian growth.",
+      "cascadingImpacts": [
+        "DRC's worst Ebola outbreak in Mongbwalu + fighting cutting off medical evacuations (MSF) + Afghanistan facing a loss of women doctors → collapsing local health capacity in fragile states → elevated cross-border epidemic and displacement risk",
+        "Record-low birth rates in small economies (Saint Lucia) + foreign students reaching 20% of Slovakia's universities + German auto-to-defense labor migration → aging societies rely more heavily on cross-border talent and sectoral redeployment"
+      ],
+      "bullets": [
+        "A shallow M5.4–5.8 earthquake near Dingxi in northwestern China killed at least 39 people and injured 90 (USGS, Le Monde, Dawn, Nikkei Asia; state media initially reported 14).",
+        "Aid agencies intensified efforts to contain DR Congo's worst Ebola outbreak in Mongbwalu as MSF reported two patients died after fighting cut off evacuation from a health post (Reuters, RFI).",
+        "Afghanistan faces the prospect of having no women doctors, threatening nationwide healthcare access; Kenya's High Court voided a US health pact and data-sharing agreement (Biometric Update).",
+        "Saint Lucia's birth rate hit a record low; foreign students reached one-fifth of Slovakia's university population; Kazakhstan projected its population could reach 27.7m by 2050.",
+        "Cloudflare Radar logged a nationwide weather-driven internet outage in Paraguay (Dec 9–10) after severe storms hit Asunción; EPA RadNet radiation monitors reported normal readings across all 10 live US stations (Fukushima Safecast stale)."
+      ]
+    },
+    "public_policy": {
+      "summary": "Fiscal stress toppled Belgium's government while monetary policy divergence sharpened: markets priced high odds of a January Fed hike and BoJ tightening even as US 10-year yields fell 20 bp.",
+      "cascadingImpacts": [
+        "Polymarket pricing 77.5% odds of a 25 bp Fed hike in Jan 2027 + Bank of Japan eyeing a historic third hike in a year + USD/JPY at 161.4 → global rate divergence stays wide → pressure on leveraged sovereigns ($119.7tn world debt) and equity multiples",
+        "Belgium's PM resigning over budget cuts + Italy's industrial lobby backing an EU carbon-market blockade + Poland blocking Ukraine EU accession talks + Bulgaria/Denmark stalling EU Russia sanctions → EU fiscal and foreign-policy cohesion frays under energy and defense costs"
+      ],
+      "bullets": [
+        "US Treasury curve (Dec 11 vs Dec 3): 1m 4.29% (flat), 2y 4.74% (-12 bp), 5y 4.73% (-19 bp), 10y 4.88% (-20 bp), 30y 5.26% (-16 bp). Polymarket priced a 25 bp Fed rate hike after the Jan 2027 meeting at 77.5% ($14m vol). World debt clock stood at $119.69tn (US $40.83tn, 126.8% of GDP; China $22.40tn, 104.4%; Japan $8.65tn, 199.4%).",
+        "FX & crypto: EUR/USD 1.079 (-0.3%), USD/JPY 161.41 (+0.3%) as strong Japanese manufacturing sentiment fuelled debate over a third BoJ rate hike in a year. Bitcoin $47,193 (-0.3%; 27.2% Polymarket odds of dipping to $40k by Dec 31), Ethereum $1,469 (-0.2%).",
+        "Europe: Belgium's prime minister resigned after coalition talks collapsed over a cost-cutting budget (Irish Times); Poland blocked Ukraine's EU membership talks; Bulgaria and Denmark held up new EU sanctions on Russia; Cloudflare announced it will stop its 1.1.1.1 DNS service in Belgium on Jan 2.",
+        "US & Global: Trump threatened to veto the defense spending bill over Democratic Iran-war restrictions and met leaders of France, Italy, and Saudi Arabia at the G20. Egypt secured $2.3bn in IMF funding; Eritrea threatened reciprocal measures over a UK visa ban; Nigeria's SEC approved Luno and Blockchain.com's BC Access as regulated digital exchanges."
+      ]
+    },
+    "natural_resources": {
+      "summary": "Precious and industrial metals pulled back alongside equities, while critical-mineral dealmaking accelerated across Africa, Europe, and Central Asia as Western buyers sought non-China copper, cobalt, nickel, and lithium supply.",
+      "cascadingImpacts": [
+        "Glencore's 40% DRC copper/cobalt stake sale to US-backed Orion CMC + Nigeria's first lithium carbonate refinery deal + France backing Prony nickel acquisition → state-backed supply-chain localization accelerates → Western OEMs lock in upstream feedstock despite metal price pullbacks",
+        "Copper down 3.0% WoW to $5.42/lb and gold down 1.8% to $3,724/oz alongside S&P -3.2% → cyclical risk-off weighs on spot prices → higher financing hurdles for junior explorers even as sovereign demand for critical ores stays structural"
+      ],
+      "bullets": [
+        "Gold $3,723.70/oz (-1.8% WoW), Copper $5.423/lb (-3.0% WoW).",
+        "Glencore targeted March 2027 to close the sale of its 40% DRC copper and cobalt stake to US-backed Orion CMC (Green Building Africa), while the Atlantic Council urged a reset of the US-DRC minerals partnership.",
+        "CMFC and Singapore's Greta Minerals signed a deal to build Nigeria's first lithium carbonate refinery (ThisDay, Business News Nigeria).",
+        "France moved to support NBM's acquisition of New Caledonia nickel producer Prony Resources (SMM); Norway mapped large seabed copper resources though deep-sea mining approvals remain contested (gCaptain).",
+        "Uzbekistan's president discussed mining projects with Traxys and Glencore; Türkiye's 100-ton gold output goal put responsible mining in focus; Mauritanian gold miners resumed protests; Vantage Metals raised $1.5m for Botswana exploration."
+      ]
+    }
+  },
+  "cascadingImpacts": [
+    "Hormuz easing from 85 to 70 + Israel's Eisenkot-Lapid diplomatic reset → Brent drops 9.8% to $83.88, yet a tanker hit off Oman and a shrinking US SPR (267.1 Mb) keep energy tail risk elevated",
+    "EU gas storage down 8 points in two weeks to 58.0% + US nat gas up 11% to $3.92 → European return to fossil fuels and industrial pushback against carbon pricing (Italy) → sharper fiscal and political strain across EU coalitions (Belgium PM resignation)",
+    "Global Microsoft outage grounding IndiGo + cyberattacks halting LG Energy Solution plants and scrapping Japan's biggest IPO → single-point IT and cyber fragility hits physical aviation, manufacturing, and capital markets → faster regulatory intervention (Australia AI/online safety)",
+    "Polymarket 77.5% Fed Jan hike odds + BoJ tightening debate + US-Mexico tariff friction → equity selloff (S&P -3.2%, copper -3.0%) and 20 bp long-bond rally → tighter financial conditions for indebted sovereigns ($119.7tn global debt) and trade rerouting toward bilateral deals (Canada-India, US-Vietnam)"
+  ],
+  "outlooks": {
+    "1m": {
+      "base": [
+        "Israel-Iran ceasefire holds through year-end (89.5% on Polymarket) while Hormuz stays heavily constrained with sporadic proxy/tanker incidents; Brent trades $78–$92.",
+        "EU gas storage falls into the low 50s by mid-January, keeping European and US natural gas elevated.",
+        "Equities stay volatile (VIX 20–26) heading into the January 2027 Fed meeting and potential BoJ rate decision.",
+        "Russia maintains winter strikes on Ukrainian infrastructure despite holiday-ceasefire talk; DRC Ebola containment remains localized but strained by fighting."
+      ],
+      "risks": [
+        "A confirmed sea-mine campaign or fatal tanker sinking in Hormuz snaps Brent back above $100.",
+        "A surprise 25 bp Fed hike combined with a BoJ hike triggers a sharper equity and yen-carry unwind.",
+        "Further major cyberattacks or cloud outages disrupt year-end aviation, energy, or payment infrastructure."
+      ]
+    },
+    "6m": {
+      "base": [
+        "Hormuz transits recover gradually if US-Iran talks gain traction, while Atlantic Basin crude (Guyana 1.1 mb/d) and US builds cap upside in oil.",
+        "Europe finishes winter with depleted gas storage (30%–40%), driving a costly 2027 refill season and renewed debate over EU carbon pricing and fiscal rules.",
+        "Bilateral tariff deals (Canada-India, US-Vietnam, Pakistan) partially offset US-Mexico and US-China trade friction; AI hardware chains continue shifting outside China.",
+        "European defense procurement (Patriots, Rheinmetall) and US-backed African critical-mineral deals (DRC copper/cobalt, Nigeria lithium) move from MoUs into financing."
+      ],
+      "risks": [
+        "US-Iran ceasefire collapses into full Iranian airspace closure (currently 29.5% by Dec 31) and Gulf energy-infrastructure strikes.",
+        "Coalition collapses spread beyond Belgium as European governments struggle to fund defense and energy subsidies under 4.8%+ global benchmark yields.",
+        "Ebola spreads beyond eastern DRC or Sudan's weaponized famine triggers a wider regional refugee crisis."
+      ]
+    },
+    "2y": {
+      "base": [
+        "New LNG supply commitments (ExxonMobil Mozambique/PNG, Azerbaijan-US gas, Iraq import terminal) begin reshaping global gas flows away from Gulf chokepoints.",
+        "Western critical-mineral supply chains add meaningful non-China processing capacity (Orion CMC DRC copper/cobalt closing target March 2027, Nigeria lithium refinery, New Caledonia nickel).",
+        "Enterprise IT and sovereign AI policy embed mandatory cyber-resilience, human-in-the-loop controls, and regional data-center siting rules (echoing Indiana moratorium debates).",
+        "European defense industrial capacity expands structurally, absorbing displaced legacy auto-sector labor and integrating with Indo-Pacific partners like Japan."
+      ],
+      "risks": [
+        "Prolonged high real rates and $120tn+ global sovereign debt force fiscal austerity or debt restructurings in mid-tier economies.",
+        "Export-control escalation bifurcates semiconductor and AI-model ecosystems more sharply across Taiwan, Southeast Asia, and China.",
+        "Multi-year El Niño and climate extremes compound conflict-driven food shortages across the Pacific and East Africa."
+      ]
+    },
+    "5y": {
+      "base": [
+        "Global energy runs on a dual-track system: diversified LNG and Atlantic Basin oil alongside expanding renewables and storage, with permanent bypass infrastructure around Hormuz.",
+        "Compute, cyber-defense, and critical-mineral refining operate as regulated strategic utilities backed by sovereign funds and defense budgets.",
+        "Demographic divergence widens: aging Europe and East Asia rely on automation, cross-border student/labor inflows, and defense-industrial reskilling while Central Asia and parts of Africa expand working-age populations."
+      ],
+      "risks": [
+        "A breakdown in nuclear or great-power deterrence (Sarmat deployment, Taiwan Strait, or Gulf escalation) triggers systemic trade and capital fragmentation.",
+        "Unchecked sovereign debt trajectories collide with higher defense, climate, and pension bills, forcing financial repression or inflation."
+      ]
+    }
+  }
+}
