@@ -57,7 +57,7 @@
       ],
       "bullets": [
         "Brent $88.30 (+5.3% WoW), WTI $81.30 (+4.3%), US natural gas $3.52 (-10.2%).",
-        "EIA via World Monitor (week to Dec 11): US commercial crude 422.5 Mb (-2.1 Mb), SPR 263.1 Mb (-4.0 Mb, its eighth straight weekly draw in the table), refinery runs 17.2 mb/d (from 17.4), gas storage 3,756 Bcf (-55).",
+        "EIA via World Monitor (week to Dec 11): US commercial crude 422.5 Mb (-2.1 Mb), SPR 263.1 Mb (-4.0 Mb, down from 282.6 Mb in late October), refinery runs 17.2 mb/d (from 17.4), gas storage 3,756 Bcf (-55).",
         "EU gas storage 55.8% on Dec 18 (from 58.0% on Dec 11).",
         "Headlines: 'Oil exports through Hormuz have rebounded, at a cost' (Oman); Pakistan's solar boom is cushioning it from the Hormuz crisis; Angola's oil output dipped below target; Norway's Arctic oil push faces a test as output dips; BAPCO is exploring Libyan oil and gas assets.",
         "New supply and deals: TotalEnergies approved Papua LNG (Hyundai E&C/JGC and Daewoo E&C won plant orders); the US signed civil nuclear agreements with Kazakhstan and Uzbekistan; a 20-year Georgia–Azerbaijan gas deal took effect."
@@ -81,7 +81,7 @@
       "summary": "Ukraine moved back to Critical despite holiday truces, Gulf and Red Sea attacks resumed against shipping and Saudi infrastructure, and Africa's conflicts stayed deadly. ACLED tables cover December to date, so counts rise as the month fills in.",
       "cascadingImpacts": [
         "Houthi strikes on Jazan port, a Saudi gas company and landmark towers + Saudi strikes killing 10 in Sanaa + tanker sinking off Djibouti → Red Sea security fatalities reach 1,183 December-to-date → Bab el-Mandeb transits stay 21% below baseline and Saudi growth takes a hit",
-        "Ukraine CII 81 + Black Sea drone strikes reported near Romanian-linked ships + European instability scores rising (Poland +8, Germany +8) → European defense spending and drone-defense laws spread (Bulgaria lets its military shoot down drones without ministerial sign-off; Denmark to produce French missiles)"
+        "Ukraine CII 81 + reports of Russian Black Sea drone strikes involving ships off Romania + European instability scores rising (Poland +8, Germany +8) → European defense spending and drone-defense laws spread (Bulgaria lets its military shoot down drones without ministerial sign-off; Denmark to produce French missiles)"
       ],
       "bullets": [
         "Top instability scores: Ukraine 81 (+8, Critical), Yemen 75 (-1), Syria 73 (+2), Pakistan 70, Mexico 70, Israel 70, Iran 66, Russia 63 (+2), Lebanon 61 (+1). Geo-convergence leaders: Yemen 70, Saudi Arabia 19, Syria 18 (from 2), Lebanon 10, Iran 9.",
@@ -118,7 +118,7 @@
       ]
     },
     "logistics": {
-      "summary": "Chokepoint risk widened from Hormuz to the wider shipping network: six of 13 tracked chokepoints are now Yellow or Red, up from three.",
+      "summary": "Chokepoint risk widened from Hormuz to the wider shipping network: seven of 13 tracked chokepoints are now Yellow or Red, up from four.",
       "cascadingImpacts": [
         "Hormuz Red 85 + Bab el-Mandeb Yellow 45 + Cape of Good Hope and Gibraltar now Yellow 25 (High congestion, 2 warnings each) → longer routes and congestion at the rerouting chokepoints → container and tanker rates stay firm into Q1",
         "Taiwan Strait upgraded to Yellow 20 with 7-day transits down 11.6% WoW + Trump's TSMC remarks + chip export bill → shippers and electronics firms hedge Taiwan routing and inventory"
