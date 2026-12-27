@@ -1,0 +1,231 @@
+{
+  "weekId": "2026-12-27",
+  "title": "Hormuz flares back to 85 and Brent jumps 5%, while Nasdaq rallies 5.5% into an 84.5% Fed-hike bet",
+  "published": "2026-12-27",
+  "timezone": "Europe/Prague",
+  "weekLabel": "27 Dec 2026 – 2 Jan 2027",
+  "topMovers": [
+    {
+      "magnitude": "Brent +5.3% / Hormuz 70→85",
+      "label": "Gulf shipping risk re-escalates",
+      "cause": "World Monitor's Hormuz disruption score rose from 70 to 85 (Red, 5 navigational warnings); official transits were 1 on the latest day and 3.7/day over 7 days vs an 85.9 baseline. Headlines reported two vessels struck by projectiles in Hormuz, two tankers hit by drone at Iraq's Basra ports, a tanker sunk after an attack off Djibouti, and Houthi strikes on Saudi Arabia's Jazan port and a Saudi gas company. Brent rose 5.3% to $88.30 and WTI 4.3% to $81.30.",
+      "tone": "up",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "Nasdaq +5.5% / VIX -25%",
+      "label": "Equities rip even as yields and Fed-hike odds rise",
+      "cause": "The S&P 500 gained 3.3% to 7,301 and the Nasdaq 5.5% to 24,888; VIX fell 25% to 17.39 and World Monitor's Fear & Greed rose from 49.6 to 56. At the same time the 10-year Treasury rose 10 bp to 4.98% and the 2-year 7 bp to 4.81% (Dec 18), and Polymarket's odds of a 25 bp Fed hike in January 2027 climbed from 77.5% to 84.5% ($22m volume).",
+      "tone": "up",
+      "domain": "public_policy"
+    },
+    {
+      "magnitude": "Ukraine CII 73→81",
+      "label": "Ukraine returns to Critical despite Christmas truces",
+      "cause": "Ukraine's World Monitor instability score rose 8 points to 81 (Critical, trend Rising +3) while Pope Leo XIV welcomed holiday ceasefires between Russia and Ukraine. ACLED December-to-date shows 3,359 events and 2,065 fatalities in the Ukraine war. Polymarket priced a prisoner exchange by Dec 31 at 73%.",
+      "tone": "up",
+      "domain": "war"
+    },
+    {
+      "magnitude": "Senate chip bill + 3 firms blacklisted",
+      "label": "US tightens the AI chip perimeter",
+      "cause": "The US Senate passed bipartisan AI chip export controls targeting China after the Nvidia smuggling scandal and sent them to the House, which may vote Monday. The US added three Nvidia-backed Japanese AI firms to the Entity List for chip smuggling, Singapore opened a new probe into Megaspeed, and Trump called TSMC's Taiwan chips \"made in China\".",
+      "tone": "watch",
+      "domain": "ai"
+    },
+    {
+      "magnitude": "Nat gas -10.2% / EU storage 55.8%",
+      "label": "US gas falls while EU storage keeps draining",
+      "cause": "US natural gas fell 10.2% to $3.52 after last week's 11% jump, and US storage drew 55 Bcf to 3,756 Bcf (week to Dec 11). EU gas storage fell another 2.2 points to 55.8% (Dec 18), so the cheaper US price does not remove Europe's winter risk.",
+      "tone": "watch",
+      "domain": "energy"
+    },
+    {
+      "magnitude": "Copper +1.8% / Los Bronces halted",
+      "label": "Chile suspends a major copper mine",
+      "cause": "Chile ordered Anglo American's Los Bronces copper mine suspended over environmental damage (Reuters), and copper rose 1.8% to $5.52/lb. Zambia reported a second tailings dam collapse in Kitwe, and Cobre lost BHP as a partner in Botswana.",
+      "tone": "up",
+      "domain": "natural_resources"
+    }
+  ],
+  "domains": {
+    "energy": {
+      "summary": "Source: World Monitor crawlable-live-pulse-2026-12-21.json (captured Dec 21, ~05:47 Prague time), compared with the Dec 14 pulse. It is the newest published pulse, so it misses Dec 21–27. The quote block's timestamp field still reads Nov 24 although prices changed, so treat quote dates as unverified. Oil rebounded as Gulf and Red Sea attacks resumed, while US gas gave back last week's spike.",
+      "cascadingImpacts": [
+        "Hormuz disruption 85 + Basra and Djibouti tanker strikes + Houthi hits on Saudi gas and port assets → Brent back to $88 and war-risk premiums rise → importers lean harder on Atlantic Basin crude and new LNG supply (TotalEnergies' Papua LNG final investment decision)",
+        "EU storage at 55.8% and falling ~2 points a week + Germany warned it may need 50 new power plants → Europe enters January with thin buffers → more spending on firm power and LNG terminals, and pressure on EU carbon costs"
+      ],
+      "bullets": [
+        "Brent $88.30 (+5.3% WoW), WTI $81.30 (+4.3%), US natural gas $3.52 (-10.2%).",
+        "EIA via World Monitor (week to Dec 11): US commercial crude 422.5 Mb (-2.1 Mb), SPR 263.1 Mb (-4.0 Mb, its eighth straight weekly draw in the table), refinery runs 17.2 mb/d (from 17.4), gas storage 3,756 Bcf (-55).",
+        "EU gas storage 55.8% on Dec 18 (from 58.0% on Dec 11).",
+        "Headlines: 'Oil exports through Hormuz have rebounded, at a cost' (Oman); Pakistan's solar boom is cushioning it from the Hormuz crisis; Angola's oil output dipped below target; Norway's Arctic oil push faces a test as output dips; BAPCO is exploring Libyan oil and gas assets.",
+        "New supply and deals: TotalEnergies approved Papua LNG (Hyundai E&C/JGC and Daewoo E&C won plant orders); the US signed civil nuclear agreements with Kazakhstan and Uzbekistan; a 20-year Georgia–Azerbaijan gas deal took effect."
+      ]
+    },
+    "ai": {
+      "summary": "Policy, not models, moved AI this week: Washington tightened chip export controls and enforcement across Asia, and compute rental prices kept softening in prediction markets.",
+      "cascadingImpacts": [
+        "Senate chip export bill + Entity List additions for Japanese firms + Singapore's Megaspeed probe → compliance risk spreads from China to Japan and Southeast Asia → Asian data center projects stall ('Washington's China crackdown throws Asian data centers into chaos') and sovereign AI builds accelerate (UK military AI with Ukraine)",
+        "Softer GPU rental pricing (Ornn B300 >$12 in Jan at 12.5%, from 23.5%) + Germany's power-plant gap + Indiana data center moratorium risk (18.5%) → cheaper compute for buyers but squeezed returns for leveraged GPU clouds → power access becomes the binding constraint over chip supply"
+      ],
+      "bullets": [
+        "The Senate passed bipartisan AI chip export controls targeting China; the House may vote Monday (Nikkei Asia, others).",
+        "The US blacklisted three Nvidia-backed Japanese AI firms for chip smuggling; Singapore launched a new probe into Megaspeed, the company at the center of the Nvidia scandal (NBC News).",
+        "Trump called TSMC's Taiwan-made chips 'made in China'; the UK is investing in sovereign AI infrastructure for military innovation with Ukraine.",
+        "Polymarket compute markets: Ornn B300 >$12/hr in Jan 2027 at 12.5% (from 23.5%), H100 >$2.90 in Jan at 23.5%, B200 >$9 in Jan at 17.5%. A thin market ($1m) on AI labs announcing two Millennium Prize solutions in 2026 jumped from 10.1% to 80.6%. Treat it as unverified until a lab announcement is confirmed.",
+        "Malaysia rose 12 places to 26th in Oxford's AI readiness index; Oman ratified a global AI agreement; Europe was warned that AI threatens tax revenues; Japan's Noetra released its first two LLMs."
+      ]
+    },
+    "war": {
+      "summary": "Ukraine moved back to Critical despite holiday truces, Gulf and Red Sea attacks resumed against shipping and Saudi infrastructure, and Africa's conflicts stayed deadly. ACLED tables cover December to date, so counts rise as the month fills in.",
+      "cascadingImpacts": [
+        "Houthi strikes on Jazan port, a Saudi gas company and landmark towers + Saudi strikes killing 10 in Sanaa + tanker sinking off Djibouti → Red Sea security fatalities reach 1,183 December-to-date → Bab el-Mandeb transits stay 21% below baseline and Saudi growth takes a hit",
+        "Ukraine CII 81 + Black Sea drone strikes reported near Romanian-linked ships + European instability scores rising (Poland +8, Germany +8) → European defense spending and drone-defense laws spread (Bulgaria lets its military shoot down drones without ministerial sign-off; Denmark to produce French missiles)"
+      ],
+      "bullets": [
+        "Top instability scores: Ukraine 81 (+8, Critical), Yemen 75 (-1), Syria 73 (+2), Pakistan 70, Mexico 70, Israel 70, Iran 66, Russia 63 (+2), Lebanon 61 (+1). Geo-convergence leaders: Yemen 70, Saudi Arabia 19, Syria 18 (from 2), Lebanon 10, Iran 9.",
+        "Middle East: two vessels struck by projectiles in Hormuz; two tankers hit by drone at Basra; Pakistan said four nationals were killed in Iran; the US Senate will probe how Trump took the US to war in Iran (Reuters). Polymarket: US–Iran effective ceasefire through Dec 31 at 79.5%; US strike on Cuba by Dec 31 at 11.9%.",
+        "ACLED December-to-date: Ukraine war 3,359 events / 2,065 fatalities; Red Sea security 1,186 / 1,183; Horn of Africa 270 / 410; Nigeria 221 / 403; Sudan 81 / 363; Sahel 66 / 168; Myanmar 225 / 149; India–Pakistan 1,127 events / 138 fatalities (diplomats summoned over border gunfire).",
+        "UCDP (October, candidate release): Ukraine 6,194 deaths, Yemen 1,563, Sudan 692, Nigeria 659, Pakistan 517, Ethiopia 503.",
+        "Tracked military aircraft fell from 63 to 36 (Iran theater 12, Korea 4, Taiwan Strait 1). Israel's PM Eisenkot condemned violent right-wing protests (43 police injured); Hezbollah's chief vowed 'no limits' after a death at a Beirut protest."
+      ]
+    },
+    "food": {
+      "summary": "Famine risk is now the main food story: South Sudan could see famine this month, and Haiti and Sudan's displacement camps are deteriorating.",
+      "cascadingImpacts": [
+        "South Sudan fighting + Sudan drone strikes on displacement camps + Horn of Africa fatalities at 410 December-to-date → famine pockets and cross-border displacement → donor gaps (Norway's $8.2m to WFP is small against the need)",
+        "Brent back near $88 + fuel and food inflation in import-reliant economies (Namibia) + election-season price rises in Nigeria → higher retail food prices into Q1 2027 → wider political risk"
+      ],
+      "bullets": [
+        "Reuters: parts of South Sudan could face famine as early as this month; Norway gave WFP $8.2m.",
+        "Haiti: an aid worker warned that hunger and child malnutrition are worsening.",
+        "Trade and inputs: Kazakhstan raised grain exports to Afghanistan by 39%; Laos is betting on fertiliser with China's help; Pakistan's Punjab sugar mills rejected a Rs425/maund cane price.",
+        "Softs: Arabica coffee rose more than 3% on Dec 21 (Vietnam.vn via World Monitor)."
+      ]
+    },
+    "transport": {
+      "summary": "Commercial aviation reopened routes in the Levant and North Africa, while EV supply chains came under scrutiny over battery data, recycling costs and nickel sourcing.",
+      "cascadingImpacts": [
+        "Lebanon opening its northern airport and reopening a Syria crossing + El Al resuming Morocco flights after 3+ years → regional travel and trade start to normalize → those routes stay sensitive to any Israel–Lebanon flare-up",
+        "Concerns over Indonesian nickel sourcing for EVs + Korea pushing EV battery data standards + Malaysia's EV battery cost debate → tighter traceability rules → higher compliance costs for automakers using Indonesian supply chains (CATL)"
+      ],
+      "bullets": [
+        "Lebanon opened its northern airport and reopened a Syria border crossing; El Al resumed direct flights to Morocco, and Arkia will follow.",
+        "Air Canada launched Halifax–Barbados nonstops; Helsinki added Pula; an Air France Paris–Miami flight diverted to Iceland after a cargo-hold alarm.",
+        "EVs: debate over CATL's role in Indonesia's battery ambitions; South Korea urged to tighten EV battery data standards; Malaysia experts warned consumers shouldn't foot the EV battery bill.",
+        "Fuel: diesel and heating oil prices rose in Luxembourg as crude rebounded."
+      ]
+    },
+    "logistics": {
+      "summary": "Chokepoint risk widened from Hormuz to the wider shipping network: six of 13 tracked chokepoints are now Yellow or Red, up from three.",
+      "cascadingImpacts": [
+        "Hormuz Red 85 + Bab el-Mandeb Yellow 45 + Cape of Good Hope and Gibraltar now Yellow 25 (High congestion, 2 warnings each) → longer routes and congestion at the rerouting chokepoints → container and tanker rates stay firm into Q1",
+        "Taiwan Strait upgraded to Yellow 20 with 7-day transits down 11.6% WoW + Trump's TSMC remarks + chip export bill → shippers and electronics firms hedge Taiwan routing and inventory"
+      ],
+      "bullets": [
+        "Red: Hormuz 85 (from 70; 3.7/day 7-day avg vs 85.9 baseline), Kerch 70 (0.4/day vs 13.9). Yellow: Bab el-Mandeb 45 (26.3/day vs 33.4, -12.4% WoW), Bosphorus 30 (49.6 vs 92.5), Cape of Good Hope 25 (72.3 vs 89.3), Gibraltar 25 (133.6 vs 134.9), Taiwan Strait 20 (207.6 vs 239.5).",
+        "Green: Suez 15 (42.6/day vs 38.4 baseline, -10.5% WoW), Malacca 0 (230.3, +5.1%), Panama 15 (28.3 vs 31.2, High congestion), Dover 15, Korea Strait 0, Lombok 0.",
+        "Incidents: fire on a Saudi-linked tanker off Djibouti (seven missing) and a tanker sunk after an attack there (two Indians missing); 40 Indian seafarers safe after tanker attacks near Iraq and the Red Sea; Bulgaria began raising and towing the tanker Kairos.",
+        "Infrastructure: Mauritania signed a €260.9m deal for a Nouadhibou deep-water port; Taiwan's robotics alliance pushed common modules as a fragmented supply chain slows commercialization."
+      ]
+    },
+    "demographics": {
+      "summary": "Health and displacement drove demographics: Ebola control in eastern DRC is failing under fighting, US measles cases were priced near 10,000 for 2026, and two censuses revised populations.",
+      "cascadingImpacts": [
+        "Armed conflict in eastern DRC + WHO's call for a truce + Mukwege urging pressure on Rwanda and Uganda → Ebola response described as 'nearly impossible' → cross-border spread risk into the Great Lakes and new donor needs",
+        "Afghan returns (UNHCR weekly update) + a fourth year of university bans for Afghan women + Kazakhstan grain inflows → a growing population with weak human capital and heavy aid dependence"
+      ],
+      "bullets": [
+        "DRC: WHO chief urged a truce as violence undermines the Ebola response; reports call the fight 'nearly impossible'.",
+        "Polymarket: at least 10,000 US measles cases in 2026 priced at 89%.",
+        "Censuses: Uzbekistan revised its population up by nearly 787,000; Lesotho's census put it at 2.09 million.",
+        "Displacement: UNHCR Afghan returns update (Dec 6–19); UN says drone strikes killed dozens in a Sudan displacement camp.",
+        "Labor coercion: an Indian man from Telangana was forced into the Russian army and is feared dead in a drone attack."
+      ]
+    },
+    "public_policy": {
+      "summary": "Markets priced a January Fed hike more firmly while equities rallied; Washington moved on chips and opened a Senate probe into the Iran war; Europe's unrest and election risk rose.",
+      "cascadingImpacts": [
+        "Fed January hike odds at 84.5% + 10-year at 4.98% and 30-year at 5.37% + US debt at $40.88tn (+$53bn WoW on the World Monitor clock) → higher financing costs for governments and housing → equity rally vulnerable if the hike lands with hawkish guidance",
+        "France's mass cost-of-living protests (hundreds arrested) + Lisnard at 30.1% for the 2027 presidency on a $209m market + Turkey's instability score up 10 to 46 → European political risk premia creep up → EUR/USD slips 1.0% to 1.069"
+      ],
+      "bullets": [
+        "Treasury curve (Dec 18): 3m 4.42%, 2y 4.81% (+7 bp), 10y 4.98% (+10 bp), 30y 5.37%; 10y–2y spread 17 bp, 10y–3m 56 bp. Fear & Greed 56 (Neutral); CNN gauge 40 (Fear); AAII bulls 39.2% / bears 40.2%.",
+        "US: Senate passed AI chip export controls; Senate probe into the Iran war announced; US–Kazakhstan/Uzbekistan civil nuclear deals. Canada placed tariffs on some imports containing Russian steel and aluminum.",
+        "Europe: French police arrested hundreds as anti-government protests spread; EU parliament called for more Myanmar sanctions after the ICJ genocide verdict; Bulgaria authorized its military to destroy drones without waiting for the defence minister.",
+        "Elsewhere: Fiji set a general election and referendum for Feb 3; Guinea held its first Senate election; Venezuela's court overhaul is meant to pave the way for 2027 elections; Mongolia held rates at 12.5%. World debt clock: $119.83tn (from $119.69tn)."
+      ]
+    },
+    "natural_resources": {
+      "summary": "Supply-side mining risk rose: Chile suspended Los Bronces, Zambia suffered another tailings collapse, and new rare-earth and iron projects advanced outside China.",
+      "cascadingImpacts": [
+        "Los Bronces suspension + a second Kitwe tailings collapse in Zambia + a Chilean copper mine still spilling contaminated water → tighter environmental enforcement on copper supply → copper up 1.8% to $5.52 and longer permitting timelines for new mines",
+        "Australia expecting iron-ore export revenue to fall 25% over five years + China's November coal imports from Australia and Russia dropping + Norway weighing reopening a strategic iron mine near Russia → bulk-commodity power shifts toward buyers while Western states pay for strategic capacity"
+      ],
+      "bullets": [
+        "Prices: copper $5.52/lb (+1.8%), gold $3,678 (-1.2%), Brent $88.30, US gas $3.52.",
+        "Chile ordered Anglo American's Los Bronces copper mine suspended over environmental damage (Reuters); Zambia moved to contain pollution after a second tailings dam collapse in Kitwe; Cobre lost BHP in Botswana but stays confident in Chile.",
+        "Rare earths and nickel: Malawi's first rare-earth mine (Lindian Resources) is operating; reporting traced nickel from Indonesia's sacred forests to Volkswagen EVs.",
+        "Bulk: Australia's government sees iron-ore export revenue falling 25% over five years; China's coal imports from Australia and Russia fell in November; India's coal-mine rescue entered its final phase as flooding stalled recovery.",
+        "Strategic stocks: US SPR at 263.1 Mb (-4.0 Mb WoW). Geohazards: an M7.1 quake east of Hokkaido (Dec 18) and an M5.7 in eastern Türkiye with 248 aftershocks."
+      ]
+    }
+  },
+  "cascadingImpacts": [
+    "Hormuz back to 85 + tanker strikes at Basra, Djibouti and Hormuz + Houthi hits on Saudi energy → Brent +5.3% to $88.30 → firmer inflation expectations → 10-year at 4.98% and Fed January hike odds at 84.5%",
+    "US chip export bill + Entity List actions against Japanese firms + Singapore's Megaspeed probe → Asian data center disruption and softer GPU rental prices → sovereign and allied AI builds (UK–Ukraine military AI) gain share",
+    "Ukraine back to Critical (81) + Black Sea strikes + European instability scores up (Turkey, UK, France, Germany, Poland) → defense procurement and drone-defense laws accelerate → fiscal strain on high-debt states (France 118%, Italy 138% debt-to-GDP)",
+    "Chile's Los Bronces suspension + Zambian tailings failure + DRC fighting undermining the Ebola response → supply risk in the copper and cobalt belt → higher copper prices and premiums for responsibly sourced metals"
+  ],
+  "outlooks": {
+    "1m": {
+      "base": [
+        "The Fed hikes 25 bp on Jan 28 (84.5% on Polymarket); equities hold most of the December rally but VIX drifts back toward 20.",
+        "Hormuz stays Red, with sporadic tanker strikes; Brent trades $82–$95.",
+        "EU gas storage falls toward ~50% by mid-January at the current ~2-point weekly drawdown.",
+        "Holiday truces in Ukraine prove partial; a prisoner exchange happens by Dec 31 (73%) while strikes resume in January."
+      ],
+      "risks": [
+        "A confirmed tanker sinking or mine strike inside Hormuz sends Brent back above $100.",
+        "The House passes the chip bill with broader country scope, hitting Nvidia, TSMC and Asian cloud names.",
+        "South Sudan's famine is declared and Sudan's camp attacks intensify, triggering a regional displacement wave."
+      ]
+    },
+    "6m": {
+      "base": [
+        "Hormuz transits recover partly if US–Iran ceasefire terms hold; new LNG (Papua LNG FID, PNG plant orders) and Atlantic Basin crude limit oil upside.",
+        "Europe exits winter with very low storage and faces a costly refill season; firm-power buildout (Germany's 50-plant gap) becomes a central policy fight.",
+        "AI compute oversupply at the margin keeps GPU rental prices soft, while export-control compliance reshapes Asian data center siting.",
+        "Copper stays tight on permitting and environmental enforcement in Chile and Zambia."
+      ],
+      "risks": [
+        "Higher-for-longer rates plus debt servicing costs trigger a bond-market revolt in a high-debt European state.",
+        "The French 2027 race and social unrest push France's fiscal plans off course.",
+        "Ebola spreads beyond eastern DRC into neighboring states."
+      ]
+    },
+    "2y": {
+      "base": [
+        "Gulf export routes are partly redesigned around Hormuz and Bab el-Mandeb risk (pipelines, Omani and Red Sea bypasses), with a permanent shipping risk premium.",
+        "Allied AI supply chains formalize: export-control regimes harmonize across the US, Japan and Singapore, and sovereign compute expands in Europe and the Gulf.",
+        "Europe's defense-industrial expansion (missiles, drones, air defense) becomes a growth driver and a fiscal burden at the same time."
+      ],
+      "risks": [
+        "A Ukraine settlement fails and the war spills further into the Black Sea and NATO airspace.",
+        "Power scarcity, not chips, caps AI deployment in Europe and parts of the US (moratoria in states like Indiana)."
+      ]
+    },
+    "5y": {
+      "base": [
+        "Energy runs on a dual system: diversified LNG and Atlantic Basin oil alongside renewables, storage and new civil nuclear partnerships (Central Asia).",
+        "Critical-mineral supply diversifies (Malawi rare earths, African copper and cobalt) but with stricter environmental rules and higher costs.",
+        "Demographics split further: censuses in Central Asia show growing working-age populations while aging Europe and East Asia lean on automation and migration."
+      ],
+      "risks": [
+        "Great-power fragmentation over Taiwan and chips splits the global compute and electronics market.",
+        "Sovereign debt ($119.8tn globally on the World Monitor clock) collides with defense and climate spending, forcing financial repression or inflation."
+      ]
+    }
+  }
+}
